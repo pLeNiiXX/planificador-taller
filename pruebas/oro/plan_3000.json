@@ -1,0 +1,4818 @@
+{
+ "stock0": {
+  "MP-LONA": 1860.0,
+  "MP-CINTA": 5000.0,
+  "MP-ESPUMA": 650.0,
+  "SE-PANEL20": 150.0,
+  "SE-CORREA": 300.0,
+  "MP-CREM": 4000.0,
+  "MP-HEB": 3900.0,
+  "SE-PANEL30": 0.0,
+  "SE-SOLAPA": 0.0,
+  "MP-NAILON": 520.0,
+  "MP-PIEL": 1600.0
+ },
+ "ubic": {
+  "MP-LONA": true,
+  "MP-CINTA": true,
+  "MP-ESPUMA": true,
+  "SE-PANEL20": true,
+  "SE-CORREA": true,
+  "MP-CREM": true,
+  "MP-HEB": true,
+  "SE-PANEL30": true,
+  "SE-SOLAPA": true,
+  "MP-NAILON": true,
+  "MP-PIEL": true
+ },
+ "desc_mat": {
+  "MP-LONA": "Lona encerada (m)",
+  "MP-CINTA": "Cinta de nailon 40 mm (m)",
+  "MP-ESPUMA": "Espuma de 8 mm (m)",
+  "SE-PANEL20": "Paneles cortados 20 L",
+  "SE-CORREA": "Correa acolchada",
+  "MP-CREM": "Cremallera 50 cm",
+  "MP-HEB": "Hebilla de 40 mm",
+  "SE-PANEL30": "Paneles cortados 30 L",
+  "SE-SOLAPA": "Solapa serigrafiada",
+  "MP-NAILON": "Nailon ripstop (m)",
+  "MP-PIEL": "Piel vacuno (dm²)"
+ },
+ "necesidad_total": {
+  "MP-LONA": 1530.0,
+  "MP-CINTA": 4000.0,
+  "MP-ESPUMA": 900.0,
+  "MP-CREM": 3750.0,
+  "MP-HEB": 3700.0,
+  "MP-NAILON": 660.0,
+  "MP-PIEL": 1400.0
+ },
+ "stock_alm": {
+  "MP-LONA": {
+   "TALLER": 1800.0,
+   "SUB1": 60.0
+  },
+  "MP-CINTA": {
+   "TALLER": 5000.0
+  },
+  "MP-ESPUMA": {
+   "TALLER": 650.0
+  },
+  "SE-PANEL20": {
+   "TALLER": 150.0
+  },
+  "SE-CORREA": {
+   "TALLER": 300.0
+  },
+  "MP-CREM": {
+   "TALLER": 4000.0
+  },
+  "MP-HEB": {
+   "TALLER": 3900.0
+  },
+  "SE-PANEL30": {},
+  "SE-SOLAPA": {},
+  "MP-NAILON": {
+   "TALLER": 520.0
+  },
+  "MP-PIEL": {
+   "TALLER": 1600.0
+  }
+ },
+ "camino": {
+  "MP-LONA": 400.0,
+  "MP-CINTA": 0.0,
+  "MP-ESPUMA": 300.0,
+  "SE-PANEL20": 0.0,
+  "SE-CORREA": 0.0,
+  "MP-CREM": 600.0,
+  "MP-HEB": 0.0,
+  "SE-PANEL30": 0.0,
+  "SE-SOLAPA": 0.0,
+  "MP-NAILON": 0.0,
+  "MP-PIEL": 1000.0
+ },
+ "escenario": "prudente",
+ "parametros": {
+  "personas": [
+   [
+    "Ane",
+    8.0
+   ],
+   [
+    "Jon",
+    8.0
+   ],
+   [
+    "Laura",
+    4.0
+   ],
+   [
+    "Mikel",
+    4.0
+   ],
+   [
+    "Sara",
+    4.0
+   ]
+  ],
+  "tramos": {
+   "Ane": [
+    [
+     0.0,
+     8.0
+    ]
+   ],
+   "Jon": [
+    [
+     0.0,
+     8.0
+    ]
+   ],
+   "Laura": [
+    [
+     2.0,
+     6.0
+    ]
+   ],
+   "Mikel": [
+    [
+     2.0,
+     6.0
+    ]
+   ],
+   "Sara": [
+    [
+     2.0,
+     6.0
+    ]
+   ]
+  },
+  "hora_inicio": 6.0,
+  "taller": "Taller de ejemplo",
+  "operarios": {
+   "LASER": [
+    "Ane",
+    "Jon"
+   ]
+  },
+  "excepcion_maquina": null,
+  "turno_maquina": null,
+  "festivos": [
+   "2026-03-19"
+  ],
+  "fijas": [
+   [
+    "P007",
+    3,
+    "Sara"
+   ],
+   [
+    "P016",
+    1,
+    "Jon"
+   ],
+   [
+    "P008",
+    3,
+    "Sara"
+   ],
+   [
+    "P009",
+    3,
+    "Sara"
+   ],
+   [
+    "P013",
+    0,
+    "Jon"
+   ],
+   [
+    "P010",
+    3,
+    "Sara"
+   ],
+   [
+    "P017",
+    1,
+    "Jon"
+   ],
+   [
+    "P018",
+    1,
+    "Sara"
+   ],
+   [
+    "P022",
+    1,
+    "Sara"
+   ]
+  ],
+  "ultimo": [
+   "P022"
+  ],
+  "clientes_bajo_pedido": [
+   "Regalos Corporativos Demo"
+  ],
+  "factor": 1.0666666666666667,
+  "dia": 11.0,
+  "min_tarea": 0.5,
+  "min_sentada": 1.5,
+  "min_arranque": 1.0,
+  "max_dias": 5,
+  "inicio": "2026-03-03",
+  "hoy": "2026-03-02",
+  "centros": [
+   "COST",
+   "MONT"
+  ],
+  "intentos": 3000,
+  "semilla": 7,
+  "reparto": {
+   "propias": 0,
+   "mira": 0.0,
+   "llena": 0,
+   "pri_op": []
+  }
+ },
+ "dias": [
+  "2026-03-03",
+  "2026-03-04",
+  "2026-03-05",
+  "2026-03-06",
+  "2026-03-09",
+  "2026-03-10",
+  "2026-03-11",
+  "2026-03-12",
+  "2026-03-13",
+  "2026-03-16"
+ ],
+ "span": 10,
+ "span_nec": 10,
+ "llenos": 8,
+ "cuello": "LASER",
+ "carga_maq": {
+  "LASER": 16.0,
+  "REMACH": 13.333333333333332,
+  "BORD": 10.666666666666666,
+  "EMBOLSADORA": 13.493333333333336,
+  "PRECINTADORA": 7.893333333333333,
+  "TINTE": 15.146666666666665
+ },
+ "ordenes": [
+  {
+   "pedido": "P001",
+   "ot": "OT-1001",
+   "rank": 1,
+   "art": "SE-PANEL20",
+   "desc": "Paneles cortados 20 L",
+   "cant": 600.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "08/03/2026",
+   "urg": 9,
+   "via": "hereda de la P007",
+   "nivel": 1,
+   "fecha_nec": "2026-03-11",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [
+    "P007",
+    "P008",
+    "P009"
+   ],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "corte láser de paneles 20 L",
+     "rec": "LASER",
+     "h": 4.2,
+     "estado_seq": "única"
+    }
+   ],
+   "h_propias": 4.2,
+   "h_sct": 0,
+   "fin": 4.48
+  },
+  {
+   "pedido": "P003",
+   "ot": "OT-1003",
+   "rank": 2,
+   "art": "SE-PANEL30",
+   "desc": "Paneles cortados 30 L",
+   "cant": 500.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "10/03/2026",
+   "urg": 9,
+   "via": "hereda de la P011",
+   "nivel": 1,
+   "fecha_nec": "2026-03-11",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [
+    "P011",
+    "P012"
+   ],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "corte láser de paneles 30 L",
+     "rec": "LASER",
+     "h": 4.5,
+     "estado_seq": "única"
+    }
+   ],
+   "h_propias": 4.5,
+   "h_sct": 0,
+   "fin": 17.4
+  },
+  {
+   "pedido": "P004",
+   "ot": "OT-1004",
+   "rank": 3,
+   "art": "SE-CORREA",
+   "desc": "Correa acolchada",
+   "cant": 900.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "07/03/2026",
+   "urg": 9,
+   "via": "hereda de la P007",
+   "nivel": 1,
+   "fecha_nec": "2026-03-11",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [
+    "P007",
+    "P008",
+    "P011"
+   ],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "cortar cinta de correa",
+     "rec": "COST",
+     "h": 4.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "coser acolchado de correa",
+     "rec": "COST",
+     "h": 12.6,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 17.1,
+   "h_sct": 0,
+   "fin": 24.24
+  },
+  {
+   "pedido": "P006",
+   "ot": "OT-1006",
+   "rank": 4,
+   "art": "SE-SOLAPA",
+   "desc": "Solapa serigrafiada",
+   "cant": 500.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "11/03/2026",
+   "urg": 9,
+   "via": "hereda de la P011",
+   "nivel": 1,
+   "fecha_nec": "2026-03-11",
+   "almacenes": [
+    "SUB1",
+    "TALLER"
+   ],
+   "pedidos_cliente": [],
+   "estado": "subcontratada",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [
+    "P011",
+    "P012"
+   ],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "SERIGRAFIA solapa en subcontrata",
+     "rec": "SCT",
+     "h": 5.0,
+     "estado_seq": "única"
+    }
+   ],
+   "h_propias": 0,
+   "h_sct": 5.0,
+   "fin": null
+  },
+  {
+   "pedido": "P007",
+   "ot": "OT-1007",
+   "rank": 5,
+   "art": "MO-20",
+   "desc": "Mochila urbana 20 L",
+   "cant": 250.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "12/03/2026",
+   "urg": 9,
+   "via": "pedido de Montaña Ficticia para el 11/03/2026",
+   "nivel": 0,
+   "fecha_nec": "2026-03-11",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [
+    {
+     "fecha": "2026-03-06",
+     "pendiente": 300.0,
+     "pedido": "V501",
+     "cliente": "Deportes Ejemplo"
+    },
+    {
+     "fecha": "2026-03-11",
+     "pendiente": 250.0,
+     "pedido": "V502",
+     "cliente": "Montaña Ficticia"
+    }
+   ],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [
+    "P001",
+    "P004"
+   ],
+   "sirve": [],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {
+    "SE-PANEL20": 150.0,
+    "SE-CORREA": 300.0
+   },
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 6.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 40,
+     "op": "bordar logo",
+     "rec": "BORD",
+     "h": 2.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 50,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.25,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 60,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 16.25,
+   "h_sct": 0,
+   "fin": 70.56
+  },
+  {
+   "pedido": "P011",
+   "ot": "OT-1011",
+   "rank": 6,
+   "art": "MO-30",
+   "desc": "Mochila de viaje 30 L",
+   "cant": 250.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "14/03/2026",
+   "urg": 9,
+   "via": "pedido de Viajes Demo para el 11/03/2026",
+   "nivel": 0,
+   "fecha_nec": "2026-03-11",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [
+    {
+     "fecha": "2026-03-11",
+     "pendiente": 200.0,
+     "pedido": "V503",
+     "cliente": "Viajes Demo"
+    },
+    {
+     "fecha": "2026-03-17",
+     "pendiente": 140.0,
+     "pedido": "V504",
+     "cliente": "Deportes Ejemplo"
+    }
+   ],
+   "estado": "plan",
+   "motivos": [
+    "parte del SE-SOLAPA que necesita viene de la orden P006, que se hace fuera (SCT): no se sabe cuándo vuelve"
+   ],
+   "bloqueos": [
+    {
+     "tipo": "subcontratado",
+     "pedido": "P006",
+     "art": "SE-SOLAPA"
+    }
+   ],
+   "deps": [
+    "P003",
+    "P004",
+    "P006"
+   ],
+   "sirve": [],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {
+    "SE-CORREA": 0.0,
+    "SE-PANEL30": 0.0,
+    "SE-SOLAPA": 0.0
+   },
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 8.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.25,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.25,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 40,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 50,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 16.0,
+   "h_sct": 0,
+   "fin": 47.30666666666667
+  },
+  {
+   "pedido": "P016",
+   "ot": "OT-1016",
+   "rank": 7,
+   "art": "CA-PIEL",
+   "desc": "Cartera de piel encerada",
+   "cant": 200.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "11/03/2026",
+   "urg": 10,
+   "via": "pedido de Regalos Muestra para el 12/03/2026",
+   "nivel": 0,
+   "fecha_nec": "2026-03-12",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [
+    {
+     "fecha": "2026-03-12",
+     "pendiente": 110.0,
+     "pedido": "V507",
+     "cliente": "Regalos Muestra"
+    }
+   ],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "corte láser de piel",
+     "rec": "LASER",
+     "h": 2.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "encerar piel",
+     "rec": "TINTE",
+     "h": 4.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "coser cartera",
+     "rec": "COST",
+     "h": 6.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 40,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 0.8,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 12.8,
+   "h_sct": 0,
+   "fin": 82.44000000000001
+  },
+  {
+   "pedido": "P015",
+   "ot": "OT-1015",
+   "rank": 8,
+   "art": "NE-01",
+   "desc": "Neceser acolchado",
+   "cant": 450.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "14/03/2026",
+   "urg": 46,
+   "via": "consumo medio (140 al mes)",
+   "nivel": 0,
+   "fecha_nec": "2026-04-17",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [
+    {
+     "fecha": "2026-03-07",
+     "pendiente": 120.0,
+     "pedido": "V505",
+     "cliente": "Farmacias Muestra"
+    }
+   ],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser forro",
+     "rec": "COST",
+     "h": 4.05,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "montar neceser",
+     "rec": "MONT",
+     "h": 4.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "embolsar neceser",
+     "rec": "EMBALAJE",
+     "h": 1.35,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 9.9,
+   "h_sct": 0,
+   "fin": 39.986666666666665
+  },
+  {
+   "pedido": "P005",
+   "ot": "OT-1005",
+   "rank": 9,
+   "art": "SE-CORREA",
+   "desc": "Correa acolchada",
+   "cant": 1000.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "16/03/2026",
+   "urg": 66,
+   "via": "hereda de la P008",
+   "nivel": 1,
+   "fecha_nec": "2026-05-07",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [],
+   "estado": "plan",
+   "motivos": [
+    "faltan 10 uds de MP-ESPUMA Espuma de 8 mm (m) que están en camino, sin fecha (hay 290 en TALLER, necesita 300)"
+   ],
+   "bloqueos": [
+    {
+     "tipo": "espera",
+     "art": "MP-ESPUMA",
+     "antes": 290.0,
+     "cant": 300.0,
+     "camino": 300.0
+    }
+   ],
+   "deps": [],
+   "sirve": [
+    "P008",
+    "P009",
+    "P012"
+   ],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "cortar cinta de correa",
+     "rec": "COST",
+     "h": 5.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "coser acolchado de correa",
+     "rec": "COST",
+     "h": 14.0,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 19.0,
+   "h_sct": 0,
+   "fin": 57.266666666666666
+  },
+  {
+   "pedido": "P008",
+   "ot": "OT-1008",
+   "rank": 10,
+   "art": "MO-20",
+   "desc": "Mochila urbana 20 L",
+   "cant": 250.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "14/03/2026",
+   "urg": 66,
+   "via": "consumo medio (310 al mes)",
+   "nivel": 0,
+   "fecha_nec": "2026-05-07",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [
+    {
+     "fecha": "2026-03-06",
+     "pendiente": 300.0,
+     "pedido": "V501",
+     "cliente": "Deportes Ejemplo"
+    },
+    {
+     "fecha": "2026-03-11",
+     "pendiente": 250.0,
+     "pedido": "V502",
+     "cliente": "Montaña Ficticia"
+    }
+   ],
+   "estado": "plan",
+   "motivos": [
+    "necesita SE-CORREA de la orden P005, que tiene problemas de material"
+   ],
+   "bloqueos": [
+    {
+     "tipo": "dependencia",
+     "pedido": "P005",
+     "art": "SE-CORREA"
+    }
+   ],
+   "deps": [
+    "P001",
+    "P004",
+    "P005"
+   ],
+   "sirve": [],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {
+    "SE-PANEL20": 0.0,
+    "SE-CORREA": 0.0
+   },
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 6.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 40,
+     "op": "bordar logo",
+     "rec": "BORD",
+     "h": 2.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 50,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.25,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 60,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 16.25,
+   "h_sct": 0,
+   "fin": 103.45333333333335
+  },
+  {
+   "pedido": "P012",
+   "ot": "OT-1012",
+   "rank": 11,
+   "art": "MO-30",
+   "desc": "Mochila de viaje 30 L",
+   "cant": 250.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "18/03/2026",
+   "urg": 68,
+   "via": "consumo medio (180 al mes)",
+   "nivel": 0,
+   "fecha_nec": "2026-05-09",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [
+    {
+     "fecha": "2026-03-11",
+     "pendiente": 200.0,
+     "pedido": "V503",
+     "cliente": "Viajes Demo"
+    },
+    {
+     "fecha": "2026-03-17",
+     "pendiente": 140.0,
+     "pedido": "V504",
+     "cliente": "Deportes Ejemplo"
+    }
+   ],
+   "estado": "plan",
+   "motivos": [
+    "necesita SE-CORREA de la orden P005, que tiene problemas de material",
+    "parte del SE-SOLAPA que necesita viene de la orden P006, que se hace fuera (SCT): no se sabe cuándo vuelve"
+   ],
+   "bloqueos": [
+    {
+     "tipo": "dependencia",
+     "pedido": "P005",
+     "art": "SE-CORREA"
+    },
+    {
+     "tipo": "subcontratado",
+     "pedido": "P006",
+     "art": "SE-SOLAPA"
+    }
+   ],
+   "deps": [
+    "P003",
+    "P005",
+    "P006"
+   ],
+   "sirve": [],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {
+    "SE-CORREA": 0.0,
+    "SE-PANEL30": 0.0,
+    "SE-SOLAPA": 0.0
+   },
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 8.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.25,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.25,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 40,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 50,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 16.0,
+   "h_sct": 0,
+   "fin": 100.06666666666666
+  },
+  {
+   "pedido": "P021",
+   "ot": "OT-1021",
+   "rank": 12,
+   "art": "SE-CORREA",
+   "desc": "Correa acolchada",
+   "cant": 600.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "24/03/2026",
+   "urg": 91,
+   "via": "hereda de la P009",
+   "nivel": 1,
+   "fecha_nec": "2026-06-01",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [],
+   "estado": "plan",
+   "motivos": [
+    "faltan 180 uds de MP-ESPUMA Espuma de 8 mm (m) que están en camino, sin fecha (hay 0 en TALLER, necesita 180)"
+   ],
+   "bloqueos": [
+    {
+     "tipo": "espera",
+     "art": "MP-ESPUMA",
+     "antes": 0.0,
+     "cant": 180.0,
+     "camino": 290.0
+    }
+   ],
+   "deps": [],
+   "sirve": [
+    "P009",
+    "P010"
+   ],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "cortar cinta de correa",
+     "rec": "COST",
+     "h": 3.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "coser acolchado de correa",
+     "rec": "COST",
+     "h": 8.4,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 11.4,
+   "h_sct": 0,
+   "fin": 48.56
+  },
+  {
+   "pedido": "P009",
+   "ot": "OT-1009",
+   "rank": 13,
+   "art": "MO-20",
+   "desc": "Mochila urbana 20 L",
+   "cant": 250.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "22/03/2026",
+   "urg": 91,
+   "via": "consumo medio (310 al mes)",
+   "nivel": 0,
+   "fecha_nec": "2026-06-01",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [
+    {
+     "fecha": "2026-03-06",
+     "pendiente": 300.0,
+     "pedido": "V501",
+     "cliente": "Deportes Ejemplo"
+    },
+    {
+     "fecha": "2026-03-11",
+     "pendiente": 250.0,
+     "pedido": "V502",
+     "cliente": "Montaña Ficticia"
+    }
+   ],
+   "estado": "plan",
+   "motivos": [
+    "necesita SE-CORREA de la orden P005, que tiene problemas de material",
+    "necesita SE-CORREA de la orden P021, que tiene problemas de material"
+   ],
+   "bloqueos": [
+    {
+     "tipo": "dependencia",
+     "pedido": "P005",
+     "art": "SE-CORREA"
+    },
+    {
+     "tipo": "dependencia",
+     "pedido": "P021",
+     "art": "SE-CORREA"
+    }
+   ],
+   "deps": [
+    "P001",
+    "P005",
+    "P021"
+   ],
+   "sirve": [],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {
+    "SE-PANEL20": 0.0,
+    "SE-CORREA": 0.0
+   },
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 6.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 40,
+     "op": "bordar logo",
+     "rec": "BORD",
+     "h": 2.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 50,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.25,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 60,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 16.25,
+   "h_sct": 0,
+   "fin": 92.72
+  },
+  {
+   "pedido": "P013",
+   "ot": "OT-1013",
+   "rank": 14,
+   "art": "BA-TOTE",
+   "desc": "Bolsa tote de lona",
+   "cant": 800.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "20/03/2026",
+   "urg": 106,
+   "via": "consumo medio (260 al mes)",
+   "nivel": 0,
+   "fecha_nec": "2026-06-16",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [
+    {
+     "fecha": "2026-03-13",
+     "pendiente": 900.0,
+     "pedido": "V506",
+     "cliente": "Librerías Prueba"
+    }
+   ],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "teñir lona",
+     "rec": "TINTE",
+     "h": 7.2,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "coser asas",
+     "rec": "COST",
+     "h": 5.6,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "embolsar bolsa",
+     "rec": "EMBALAJE",
+     "h": 2.4,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 15.200000000000001,
+   "h_sct": 0,
+   "fin": 90.32000000000001
+  },
+  {
+   "pedido": "P002",
+   "ot": "OT-1002",
+   "rank": 15,
+   "art": "SE-PANEL20",
+   "desc": "Paneles cortados 20 L",
+   "cant": 400.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "17/03/2026",
+   "urg": 115,
+   "via": "hereda de la P010",
+   "nivel": 1,
+   "fecha_nec": "2026-06-25",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [
+    "P010"
+   ],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "corte láser de paneles 20 L",
+     "rec": "LASER",
+     "h": 2.8,
+     "estado_seq": "única"
+    }
+   ],
+   "h_propias": 2.8,
+   "h_sct": 0,
+   "fin": 12.6
+  },
+  {
+   "pedido": "P010",
+   "ot": "OT-1010",
+   "rank": 16,
+   "art": "MO-20",
+   "desc": "Mochila urbana 20 L",
+   "cant": 250.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "26/03/2026",
+   "urg": 115,
+   "via": "consumo medio (310 al mes)",
+   "nivel": 0,
+   "fecha_nec": "2026-06-25",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [
+    {
+     "fecha": "2026-03-06",
+     "pendiente": 300.0,
+     "pedido": "V501",
+     "cliente": "Deportes Ejemplo"
+    },
+    {
+     "fecha": "2026-03-11",
+     "pendiente": 250.0,
+     "pedido": "V502",
+     "cliente": "Montaña Ficticia"
+    }
+   ],
+   "estado": "plan",
+   "motivos": [
+    "necesita SE-CORREA de la orden P021, que tiene problemas de material",
+    "le faltan 200 uds de SE-CORREA y ninguna orden de la carpeta las fabrica"
+   ],
+   "bloqueos": [
+    {
+     "tipo": "dependencia",
+     "pedido": "P021",
+     "art": "SE-CORREA"
+    },
+    {
+     "tipo": "sin_semi",
+     "art": "SE-CORREA",
+     "uds": 200.0
+    }
+   ],
+   "deps": [
+    "P002",
+    "P021"
+   ],
+   "sirve": [],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {
+    "SE-PANEL20": 0.0,
+    "SE-CORREA": 0.0
+   },
+   "sin_cubrir": {
+    "SE-CORREA": 200.0
+   },
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 6.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 40,
+     "op": "bordar logo",
+     "rec": "BORD",
+     "h": 2.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 50,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.25,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 60,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 16.25,
+   "h_sct": 0,
+   "fin": 94.50666666666667
+  },
+  {
+   "pedido": "P017",
+   "ot": "OT-1017",
+   "rank": 17,
+   "art": "CA-PIEL",
+   "desc": "Cartera de piel encerada",
+   "cant": 150.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "27/03/2026",
+   "urg": 122,
+   "via": "consumo medio (70 al mes)",
+   "nivel": 0,
+   "fecha_nec": "2026-07-02",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [
+    {
+     "fecha": "2026-03-12",
+     "pendiente": 110.0,
+     "pedido": "V507",
+     "cliente": "Regalos Muestra"
+    }
+   ],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "corte láser de piel",
+     "rec": "LASER",
+     "h": 1.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "encerar piel",
+     "rec": "TINTE",
+     "h": 3.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "coser cartera",
+     "rec": "COST",
+     "h": 4.5,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 40,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 0.6,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 9.6,
+   "h_sct": 0,
+   "fin": 95.14666666666668
+  },
+  {
+   "pedido": "P020",
+   "ot": "OT-1020",
+   "rank": 18,
+   "art": "NE-01",
+   "desc": "Neceser acolchado",
+   "cant": 300.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "30/03/2026",
+   "urg": 144,
+   "via": "consumo medio (140 al mes)",
+   "nivel": 0,
+   "fecha_nec": "2026-07-24",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [
+    {
+     "fecha": "2026-03-07",
+     "pendiente": 120.0,
+     "pedido": "V505",
+     "cliente": "Farmacias Muestra"
+    }
+   ],
+   "estado": "plan",
+   "motivos": [
+    "faltan 60 uds de MP-ESPUMA Espuma de 8 mm (m) que están en camino, sin fecha (hay 0 en TALLER, necesita 60)"
+   ],
+   "bloqueos": [
+    {
+     "tipo": "espera",
+     "art": "MP-ESPUMA",
+     "antes": 0.0,
+     "cant": 60.0,
+     "camino": 110.0
+    }
+   ],
+   "deps": [],
+   "sirve": [],
+   "relleno": false,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser forro",
+     "rec": "COST",
+     "h": 2.7,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "montar neceser",
+     "rec": "MONT",
+     "h": 3.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "embolsar neceser",
+     "rec": "EMBALAJE",
+     "h": 0.9,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 6.6000000000000005,
+   "h_sct": 0,
+   "fin": 57.720000000000006
+  },
+  {
+   "pedido": "P014",
+   "ot": "OT-1014",
+   "rank": 19,
+   "art": "RI-01",
+   "desc": "Riñonera de nailon",
+   "cant": 400.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "01/04/2026",
+   "urg": 217,
+   "via": "consumo medio (90 al mes)",
+   "nivel": 0,
+   "fecha_nec": "2026-10-05",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [],
+   "relleno": true,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser cremallera",
+     "rec": "COST",
+     "h": 3.2,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "coser cinturón",
+     "rec": "COST",
+     "h": 2.4,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "embolsar riñonera",
+     "rec": "EMBALAJE",
+     "h": 1.2,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 6.8,
+   "h_sct": 0,
+   "fin": 48.080000000000005
+  },
+  {
+   "pedido": "P019",
+   "ot": "OT-1019",
+   "rank": 20,
+   "art": "RI-01",
+   "desc": "Riñonera de nailon",
+   "cant": 300.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "06/04/2026",
+   "urg": 352,
+   "via": "consumo medio (90 al mes)",
+   "nivel": 0,
+   "fecha_nec": "2027-02-17",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [],
+   "relleno": true,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser cremallera",
+     "rec": "COST",
+     "h": 2.4,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "coser cinturón",
+     "rec": "COST",
+     "h": 1.8,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "embolsar riñonera",
+     "rec": "EMBALAJE",
+     "h": 0.9,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 5.1000000000000005,
+   "h_sct": 0,
+   "fin": 95.54666666666665
+  },
+  {
+   "pedido": "P018",
+   "ot": "OT-1018",
+   "rank": 21,
+   "art": "MO-KIDS",
+   "desc": "Mochila infantil",
+   "cant": 300.0,
+   "ud": "ud",
+   "cli": "Almacén",
+   "entrega": "11/04/2026",
+   "urg": null,
+   "via": null,
+   "nivel": 0,
+   "fecha_nec": null,
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [],
+   "estado": "plan",
+   "motivos": [
+    "falta MP-NAILON Nailon ripstop (m): hay 10 en TALLER y necesita 150 y no hay nada en camino"
+   ],
+   "bloqueos": [
+    {
+     "tipo": "insuficiente",
+     "art": "MP-NAILON",
+     "antes": 10.0,
+     "cant": 150.0,
+     "camino": 0.0
+    }
+   ],
+   "deps": [],
+   "sirve": [],
+   "relleno": true,
+   "ultimo": false,
+   "bajo_pedido": false,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 6.0,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "bordar dibujo",
+     "rec": "BORD",
+     "h": 3.6,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.2,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 10.799999999999999,
+   "h_sct": 0,
+   "fin": 37.24
+  },
+  {
+   "pedido": "P022",
+   "ot": "OT-1022",
+   "rank": 22,
+   "art": "BO-CORP",
+   "desc": "Bolsa de regalo para empresa",
+   "cant": 200.0,
+   "ud": "ud",
+   "cli": "Regalos Corporativos Demo",
+   "entrega": "17/03/2026",
+   "urg": null,
+   "via": "bajo pedido: el cliente no tiene pedido pendiente; va lo último del plan",
+   "nivel": 0,
+   "fecha_nec": null,
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedidos_cliente": [],
+   "estado": "plan",
+   "motivos": [],
+   "bloqueos": [],
+   "deps": [],
+   "sirve": [],
+   "relleno": true,
+   "ultimo": true,
+   "bajo_pedido": true,
+   "de_stock": {},
+   "sin_cubrir": {},
+   "saltados": [],
+   "ruta": [
+    {
+     "pos": 10,
+     "op": "coser asas",
+     "rec": "COST",
+     "h": 1.6,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 20,
+     "op": "bordar logo del cliente",
+     "rec": "BORD",
+     "h": 1.2,
+     "estado_seq": "confirmada"
+    },
+    {
+     "pos": 30,
+     "op": "embolsar bolsa",
+     "rec": "EMBALAJE",
+     "h": 0.6,
+     "estado_seq": "confirmada"
+    }
+   ],
+   "h_propias": 3.4,
+   "h_sct": 0,
+   "fin": 104.68000000000002
+  }
+ ],
+ "tareas": [
+  {
+   "id": 0,
+   "pedido": "P001",
+   "k": 0,
+   "rank": 1,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "corte láser de paneles 20 L",
+     "rec": "LASER",
+     "h": 4.2
+    }
+   ],
+   "h_teo": 4.2,
+   "h": 4.48,
+   "maqs": [
+    "LASER"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     0,
+     0.0,
+     4.48,
+     4.48
+    ]
+   ],
+   "ini": 0.0,
+   "fin": 4.48
+  },
+  {
+   "id": 1,
+   "pedido": "P003",
+   "k": 0,
+   "rank": 2,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "corte láser de paneles 30 L",
+     "rec": "LASER",
+     "h": 4.5
+    }
+   ],
+   "h_teo": 4.5,
+   "h": 4.8,
+   "maqs": [
+    "LASER"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     1,
+     12.6,
+     17.4,
+     4.8
+    ]
+   ],
+   "ini": 12.6,
+   "fin": 17.4
+  },
+  {
+   "id": 2,
+   "pedido": "P004",
+   "k": 0,
+   "rank": 3,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "cortar cinta de correa",
+     "rec": "COST",
+     "h": 4.5
+    }
+   ],
+   "h_teo": 4.5,
+   "h": 4.8,
+   "maqs": [],
+   "p": 1,
+   "segs": [
+    [
+     0,
+     0.0,
+     4.8,
+     4.8
+    ]
+   ],
+   "ini": 0.0,
+   "fin": 4.8
+  },
+  {
+   "id": 3,
+   "pedido": "P004",
+   "k": 1,
+   "rank": 3,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "coser acolchado de correa",
+     "rec": "COST",
+     "h": 12.6
+    }
+   ],
+   "h_teo": 12.6,
+   "h": 13.44,
+   "maqs": [],
+   "p": 1,
+   "segs": [
+    [
+     0,
+     4.8,
+     8.0,
+     3.2
+    ],
+    [
+     1,
+     11.0,
+     19.0,
+     8.0
+    ],
+    [
+     2,
+     22.0,
+     24.24,
+     2.2399999999999984
+    ]
+   ],
+   "ini": 4.8,
+   "fin": 24.24
+  },
+  {
+   "id": 4,
+   "pedido": "P007",
+   "k": 0,
+   "rank": 5,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 6.5
+    }
+   ],
+   "h_teo": 6.5,
+   "h": 6.933333333333334,
+   "maqs": [],
+   "p": 0,
+   "segs": [
+    [
+     2,
+     25.413333333333334,
+     30.0,
+     4.586666666666666
+    ],
+    [
+     3,
+     33.0,
+     35.346666666666664,
+     2.3466666666666676
+    ]
+   ],
+   "ini": 25.413333333333334,
+   "fin": 35.346666666666664
+  },
+  {
+   "id": 5,
+   "pedido": "P007",
+   "k": 1,
+   "rank": 5,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.0
+    }
+   ],
+   "h_teo": 3.0,
+   "h": 3.2,
+   "maqs": [],
+   "p": 0,
+   "segs": [
+    [
+     3,
+     35.346666666666664,
+     38.54666666666667,
+     3.2
+    ]
+   ],
+   "ini": 35.346666666666664,
+   "fin": 38.54666666666667
+  },
+  {
+   "id": 6,
+   "pedido": "P007",
+   "k": 2,
+   "rank": 5,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.0
+    }
+   ],
+   "h_teo": 2.0,
+   "h": 2.1333333333333333,
+   "maqs": [
+    "REMACH"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     4,
+     45.86666666666667,
+     48.0,
+     2.1333333333333333
+    ]
+   ],
+   "ini": 45.86666666666667,
+   "fin": 48.0
+  },
+  {
+   "id": 7,
+   "pedido": "P007",
+   "k": 3,
+   "rank": 5,
+   "ops": [
+    {
+     "pos": 40,
+     "op": "bordar logo",
+     "rec": "BORD",
+     "h": 2.5
+    }
+   ],
+   "h_teo": 2.5,
+   "h": 2.6666666666666665,
+   "maqs": [
+    "BORD"
+   ],
+   "p": 4,
+   "segs": [
+    [
+     4,
+     48.080000000000005,
+     50.0,
+     1.9199999999999946
+    ],
+    [
+     5,
+     57.0,
+     57.74666666666667,
+     0.7466666666666719
+    ]
+   ],
+   "ini": 48.080000000000005,
+   "fin": 57.74666666666667
+  },
+  {
+   "id": 8,
+   "pedido": "P007",
+   "k": 4,
+   "rank": 5,
+   "ops": [
+    {
+     "pos": 50,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.25
+    }
+   ],
+   "h_teo": 1.25,
+   "h": 1.3333333333333333,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 4,
+   "segs": [
+    [
+     5,
+     57.74666666666667,
+     59.080000000000005,
+     1.3333333333333333
+    ]
+   ],
+   "ini": 57.74666666666667,
+   "fin": 59.080000000000005
+  },
+  {
+   "id": 9,
+   "pedido": "P007",
+   "k": 5,
+   "rank": 5,
+   "ops": [
+    {
+     "pos": 60,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0
+    }
+   ],
+   "h_teo": 1.0,
+   "h": 1.0666666666666667,
+   "maqs": [
+    "PRECINTADORA"
+   ],
+   "p": 2,
+   "segs": [
+    [
+     6,
+     69.49333333333334,
+     70.56,
+     1.0666666666666667
+    ]
+   ],
+   "ini": 69.49333333333334,
+   "fin": 70.56
+  },
+  {
+   "id": 10,
+   "pedido": "P011",
+   "k": 0,
+   "rank": 6,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 8.0
+    }
+   ],
+   "h_teo": 8.0,
+   "h": 8.533333333333333,
+   "maqs": [],
+   "p": 1,
+   "segs": [
+    [
+     2,
+     24.24,
+     30.0,
+     5.760000000000002
+    ],
+    [
+     3,
+     33.0,
+     35.77333333333333,
+     2.7733333333333317
+    ]
+   ],
+   "ini": 24.24,
+   "fin": 35.77333333333333
+  },
+  {
+   "id": 11,
+   "pedido": "P011",
+   "k": 1,
+   "rank": 6,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.25
+    }
+   ],
+   "h_teo": 3.25,
+   "h": 3.466666666666667,
+   "maqs": [],
+   "p": 1,
+   "segs": [
+    [
+     3,
+     35.77333333333333,
+     39.24,
+     3.466666666666667
+    ]
+   ],
+   "ini": 35.77333333333333,
+   "fin": 39.24
+  },
+  {
+   "id": 12,
+   "pedido": "P011",
+   "k": 2,
+   "rank": 6,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.25
+    }
+   ],
+   "h_teo": 2.25,
+   "h": 2.4,
+   "maqs": [
+    "REMACH"
+   ],
+   "p": 1,
+   "segs": [
+    [
+     3,
+     39.24,
+     41.0,
+     1.759999999999998
+    ],
+    [
+     4,
+     44.0,
+     44.64,
+     0.6400000000000019
+    ]
+   ],
+   "ini": 39.24,
+   "fin": 44.64
+  },
+  {
+   "id": 13,
+   "pedido": "P011",
+   "k": 3,
+   "rank": 6,
+   "ops": [
+    {
+     "pos": 40,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.5
+    }
+   ],
+   "h_teo": 1.5,
+   "h": 1.6,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 1,
+   "segs": [
+    [
+     4,
+     44.64,
+     46.24,
+     1.6
+    ]
+   ],
+   "ini": 44.64,
+   "fin": 46.24
+  },
+  {
+   "id": 14,
+   "pedido": "P011",
+   "k": 4,
+   "rank": 6,
+   "ops": [
+    {
+     "pos": 50,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0
+    }
+   ],
+   "h_teo": 1.0,
+   "h": 1.0666666666666667,
+   "maqs": [
+    "PRECINTADORA"
+   ],
+   "p": 1,
+   "segs": [
+    [
+     4,
+     46.24,
+     47.30666666666667,
+     1.0666666666666667
+    ]
+   ],
+   "ini": 46.24,
+   "fin": 47.30666666666667
+  },
+  {
+   "id": 15,
+   "pedido": "P016",
+   "k": 0,
+   "rank": 7,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "corte láser de piel",
+     "rec": "LASER",
+     "h": 2.0
+    }
+   ],
+   "h_teo": 2.0,
+   "h": 2.1333333333333333,
+   "maqs": [
+    "LASER"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     0,
+     4.48,
+     6.613333333333333,
+     2.1333333333333333
+    ]
+   ],
+   "ini": 4.48,
+   "fin": 6.613333333333333
+  },
+  {
+   "id": 16,
+   "pedido": "P016",
+   "k": 1,
+   "rank": 7,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "encerar piel",
+     "rec": "TINTE",
+     "h": 4.0
+    }
+   ],
+   "h_teo": 4.0,
+   "h": 4.266666666666667,
+   "maqs": [
+    "TINTE"
+   ],
+   "p": 1,
+   "segs": [
+    [
+     6,
+     67.92,
+     72.18666666666667,
+     4.266666666666667
+    ]
+   ],
+   "ini": 67.92,
+   "fin": 72.18666666666667
+  },
+  {
+   "id": 17,
+   "pedido": "P016",
+   "k": 2,
+   "rank": 7,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "coser cartera",
+     "rec": "COST",
+     "h": 6.0
+    }
+   ],
+   "h_teo": 6.0,
+   "h": 6.4,
+   "maqs": [],
+   "p": 1,
+   "segs": [
+    [
+     6,
+     72.18666666666667,
+     74.0,
+     1.8133333333333326
+    ],
+    [
+     7,
+     77.0,
+     81.58666666666667,
+     4.586666666666668
+    ]
+   ],
+   "ini": 72.18666666666667,
+   "fin": 81.58666666666667
+  },
+  {
+   "id": 18,
+   "pedido": "P016",
+   "k": 3,
+   "rank": 7,
+   "ops": [
+    {
+     "pos": 40,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 0.8
+    }
+   ],
+   "h_teo": 0.8,
+   "h": 0.8533333333333334,
+   "maqs": [
+    "PRECINTADORA"
+   ],
+   "p": 1,
+   "segs": [
+    [
+     7,
+     81.58666666666667,
+     82.44000000000001,
+     0.8533333333333334
+    ]
+   ],
+   "ini": 81.58666666666667,
+   "fin": 82.44000000000001
+  },
+  {
+   "id": 19,
+   "pedido": "P015",
+   "k": 0,
+   "rank": 8,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser forro",
+     "rec": "COST",
+     "h": 4.05
+    }
+   ],
+   "h_teo": 4.05,
+   "h": 4.319999999999999,
+   "maqs": [],
+   "p": 4,
+   "segs": [
+    [
+     0,
+     2.0,
+     6.0,
+     4.0
+    ],
+    [
+     1,
+     13.0,
+     13.32,
+     0.3199999999999994
+    ]
+   ],
+   "ini": 2.0,
+   "fin": 13.32
+  },
+  {
+   "id": 20,
+   "pedido": "P015",
+   "k": 1,
+   "rank": 8,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "montar neceser",
+     "rec": "MONT",
+     "h": 4.5
+    }
+   ],
+   "h_teo": 4.5,
+   "h": 4.8,
+   "maqs": [],
+   "p": 4,
+   "segs": [
+    [
+     1,
+     13.32,
+     17.0,
+     3.6799999999999997
+    ],
+    [
+     2,
+     24.0,
+     25.12,
+     1.12
+    ]
+   ],
+   "ini": 13.32,
+   "fin": 25.12
+  },
+  {
+   "id": 21,
+   "pedido": "P015",
+   "k": 2,
+   "rank": 8,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "embolsar neceser",
+     "rec": "EMBALAJE",
+     "h": 1.35
+    }
+   ],
+   "h_teo": 1.35,
+   "h": 1.4400000000000002,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     3,
+     38.54666666666667,
+     39.986666666666665,
+     1.4400000000000002
+    ]
+   ],
+   "ini": 38.54666666666667,
+   "fin": 39.986666666666665
+  },
+  {
+   "id": 22,
+   "pedido": "P005",
+   "k": 0,
+   "rank": 9,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "cortar cinta de correa",
+     "rec": "COST",
+     "h": 5.0
+    }
+   ],
+   "h_teo": 5.0,
+   "h": 5.333333333333333,
+   "maqs": [],
+   "p": 3,
+   "segs": [
+    [
+     0,
+     2.0,
+     6.0,
+     4.0
+    ],
+    [
+     1,
+     13.0,
+     14.333333333333332,
+     1.333333333333333
+    ]
+   ],
+   "ini": 2.0,
+   "fin": 14.333333333333332
+  },
+  {
+   "id": 23,
+   "pedido": "P005",
+   "k": 1,
+   "rank": 9,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "coser acolchado de correa",
+     "rec": "COST",
+     "h": 14.0
+    }
+   ],
+   "h_teo": 14.0,
+   "h": 14.933333333333334,
+   "maqs": [],
+   "p": 3,
+   "segs": [
+    [
+     1,
+     14.333333333333332,
+     17.0,
+     2.666666666666668
+    ],
+    [
+     2,
+     24.0,
+     28.0,
+     4.0
+    ],
+    [
+     3,
+     35.0,
+     39.0,
+     4.0
+    ],
+    [
+     4,
+     46.0,
+     50.0,
+     4.0
+    ],
+    [
+     5,
+     57.0,
+     57.266666666666666,
+     0.2666666666666657
+    ]
+   ],
+   "ini": 14.333333333333332,
+   "fin": 57.266666666666666
+  },
+  {
+   "id": 24,
+   "pedido": "P008",
+   "k": 0,
+   "rank": 10,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 6.5
+    }
+   ],
+   "h_teo": 6.5,
+   "h": 6.933333333333334,
+   "maqs": [],
+   "p": 1,
+   "segs": [
+    [
+     5,
+     57.98666666666667,
+     63.0,
+     5.013333333333328
+    ],
+    [
+     6,
+     66.0,
+     67.92,
+     1.9200000000000053
+    ]
+   ],
+   "ini": 57.98666666666667,
+   "fin": 67.92
+  },
+  {
+   "id": 25,
+   "pedido": "P008",
+   "k": 1,
+   "rank": 10,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.0
+    }
+   ],
+   "h_teo": 3.0,
+   "h": 3.2,
+   "maqs": [],
+   "p": 2,
+   "segs": [
+    [
+     6,
+     70.56,
+     72.0,
+     1.4399999999999977
+    ],
+    [
+     7,
+     79.0,
+     80.76,
+     1.7600000000000025
+    ]
+   ],
+   "ini": 70.56,
+   "fin": 80.76
+  },
+  {
+   "id": 26,
+   "pedido": "P008",
+   "k": 2,
+   "rank": 10,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.0
+    }
+   ],
+   "h_teo": 2.0,
+   "h": 2.1333333333333333,
+   "maqs": [
+    "REMACH"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     7,
+     81.32000000000002,
+     83.45333333333336,
+     2.1333333333333333
+    ]
+   ],
+   "ini": 81.32000000000002,
+   "fin": 83.45333333333336
+  },
+  {
+   "id": 27,
+   "pedido": "P008",
+   "k": 3,
+   "rank": 10,
+   "ops": [
+    {
+     "pos": 40,
+     "op": "bordar logo",
+     "rec": "BORD",
+     "h": 2.5
+    }
+   ],
+   "h_teo": 2.5,
+   "h": 2.6666666666666665,
+   "maqs": [
+    "BORD"
+   ],
+   "p": 4,
+   "segs": [
+    [
+     8,
+     91.38666666666668,
+     94.0,
+     2.6133333333333155
+    ],
+    [
+     9,
+     101.0,
+     101.05333333333336,
+     0.053333333333350996
+    ]
+   ],
+   "ini": 91.38666666666668,
+   "fin": 101.05333333333336
+  },
+  {
+   "id": 28,
+   "pedido": "P008",
+   "k": 4,
+   "rank": 10,
+   "ops": [
+    {
+     "pos": 50,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.25
+    }
+   ],
+   "h_teo": 1.25,
+   "h": 1.3333333333333333,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     9,
+     101.05333333333336,
+     102.38666666666668,
+     1.3333333333333333
+    ]
+   ],
+   "ini": 101.05333333333336,
+   "fin": 102.38666666666668
+  },
+  {
+   "id": 29,
+   "pedido": "P008",
+   "k": 5,
+   "rank": 10,
+   "ops": [
+    {
+     "pos": 60,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0
+    }
+   ],
+   "h_teo": 1.0,
+   "h": 1.0666666666666667,
+   "maqs": [
+    "PRECINTADORA"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     9,
+     102.38666666666668,
+     103.45333333333335,
+     1.0666666666666667
+    ]
+   ],
+   "ini": 102.38666666666668,
+   "fin": 103.45333333333335
+  },
+  {
+   "id": 30,
+   "pedido": "P012",
+   "k": 0,
+   "rank": 11,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 8.0
+    }
+   ],
+   "h_teo": 8.0,
+   "h": 8.533333333333333,
+   "maqs": [],
+   "p": 3,
+   "segs": [
+    [
+     5,
+     57.266666666666666,
+     61.0,
+     3.7333333333333343
+    ],
+    [
+     6,
+     68.0,
+     72.0,
+     4.0
+    ],
+    [
+     7,
+     79.0,
+     79.8,
+     0.7999999999999989
+    ]
+   ],
+   "ini": 57.266666666666666,
+   "fin": 79.8
+  },
+  {
+   "id": 31,
+   "pedido": "P012",
+   "k": 1,
+   "rank": 11,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.25
+    }
+   ],
+   "h_teo": 3.25,
+   "h": 3.466666666666667,
+   "maqs": [],
+   "p": 3,
+   "segs": [
+    [
+     7,
+     79.8,
+     83.0,
+     3.200000000000003
+    ],
+    [
+     8,
+     90.0,
+     90.26666666666667,
+     0.26666666666666394
+    ]
+   ],
+   "ini": 79.8,
+   "fin": 90.26666666666667
+  },
+  {
+   "id": 32,
+   "pedido": "P012",
+   "k": 2,
+   "rank": 11,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.25
+    }
+   ],
+   "h_teo": 2.25,
+   "h": 2.4,
+   "maqs": [
+    "REMACH"
+   ],
+   "p": 1,
+   "segs": [
+    [
+     8,
+     90.26666666666667,
+     92.66666666666667,
+     2.4
+    ]
+   ],
+   "ini": 90.26666666666667,
+   "fin": 92.66666666666667
+  },
+  {
+   "id": 33,
+   "pedido": "P012",
+   "k": 3,
+   "rank": 11,
+   "ops": [
+    {
+     "pos": 40,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.5
+    }
+   ],
+   "h_teo": 1.5,
+   "h": 1.6,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 1,
+   "segs": [
+    [
+     8,
+     92.98666666666666,
+     94.58666666666666,
+     1.6
+    ]
+   ],
+   "ini": 92.98666666666666,
+   "fin": 94.58666666666666
+  },
+  {
+   "id": 34,
+   "pedido": "P012",
+   "k": 4,
+   "rank": 11,
+   "ops": [
+    {
+     "pos": 50,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0
+    }
+   ],
+   "h_teo": 1.0,
+   "h": 1.0666666666666667,
+   "maqs": [
+    "PRECINTADORA"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     9,
+     99.0,
+     100.06666666666666,
+     1.0666666666666667
+    ]
+   ],
+   "ini": 99.0,
+   "fin": 100.06666666666666
+  },
+  {
+   "id": 35,
+   "pedido": "P021",
+   "k": 0,
+   "rank": 12,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "cortar cinta de correa",
+     "rec": "COST",
+     "h": 3.0
+    }
+   ],
+   "h_teo": 3.0,
+   "h": 3.2,
+   "maqs": [],
+   "p": 2,
+   "segs": [
+    [
+     1,
+     15.4,
+     17.0,
+     1.5999999999999996
+    ],
+    [
+     2,
+     24.0,
+     25.6,
+     1.6000000000000005
+    ]
+   ],
+   "ini": 15.4,
+   "fin": 25.6
+  },
+  {
+   "id": 36,
+   "pedido": "P021",
+   "k": 1,
+   "rank": 12,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "coser acolchado de correa",
+     "rec": "COST",
+     "h": 8.4
+    }
+   ],
+   "h_teo": 8.4,
+   "h": 8.96,
+   "maqs": [],
+   "p": 2,
+   "segs": [
+    [
+     2,
+     25.6,
+     28.0,
+     2.3999999999999986
+    ],
+    [
+     3,
+     35.0,
+     39.0,
+     4.0
+    ],
+    [
+     4,
+     46.0,
+     48.56,
+     2.5600000000000023
+    ]
+   ],
+   "ini": 25.6,
+   "fin": 48.56
+  },
+  {
+   "id": 37,
+   "pedido": "P009",
+   "k": 0,
+   "rank": 13,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 6.5
+    }
+   ],
+   "h_teo": 6.5,
+   "h": 6.933333333333334,
+   "maqs": [],
+   "p": 0,
+   "segs": [
+    [
+     5,
+     57.720000000000006,
+     63.0,
+     5.279999999999994
+    ],
+    [
+     6,
+     66.0,
+     67.65333333333334,
+     1.6533333333333395
+    ]
+   ],
+   "ini": 57.720000000000006,
+   "fin": 67.65333333333334
+  },
+  {
+   "id": 38,
+   "pedido": "P009",
+   "k": 1,
+   "rank": 13,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.0
+    }
+   ],
+   "h_teo": 3.0,
+   "h": 3.2,
+   "maqs": [],
+   "p": 0,
+   "segs": [
+    [
+     6,
+     67.65333333333334,
+     70.85333333333334,
+     3.2
+    ]
+   ],
+   "ini": 67.65333333333334,
+   "fin": 70.85333333333334
+  },
+  {
+   "id": 39,
+   "pedido": "P009",
+   "k": 2,
+   "rank": 13,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.0
+    }
+   ],
+   "h_teo": 2.0,
+   "h": 2.1333333333333333,
+   "maqs": [
+    "REMACH"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     6,
+     70.85333333333334,
+     72.98666666666668,
+     2.1333333333333333
+    ]
+   ],
+   "ini": 70.85333333333334,
+   "fin": 72.98666666666668
+  },
+  {
+   "id": 40,
+   "pedido": "P009",
+   "k": 3,
+   "rank": 13,
+   "ops": [
+    {
+     "pos": 40,
+     "op": "bordar logo",
+     "rec": "BORD",
+     "h": 2.5
+    }
+   ],
+   "h_teo": 2.5,
+   "h": 2.6666666666666665,
+   "maqs": [
+    "BORD"
+   ],
+   "p": 4,
+   "segs": [
+    [
+     7,
+     79.05333333333334,
+     81.72000000000001,
+     2.6666666666666665
+    ]
+   ],
+   "ini": 79.05333333333334,
+   "fin": 81.72000000000001
+  },
+  {
+   "id": 41,
+   "pedido": "P009",
+   "k": 4,
+   "rank": 13,
+   "ops": [
+    {
+     "pos": 50,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.25
+    }
+   ],
+   "h_teo": 1.25,
+   "h": 1.3333333333333333,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 2,
+   "segs": [
+    [
+     8,
+     90.32000000000001,
+     91.65333333333334,
+     1.3333333333333333
+    ]
+   ],
+   "ini": 90.32000000000001,
+   "fin": 91.65333333333334
+  },
+  {
+   "id": 42,
+   "pedido": "P009",
+   "k": 5,
+   "rank": 13,
+   "ops": [
+    {
+     "pos": 60,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0
+    }
+   ],
+   "h_teo": 1.0,
+   "h": 1.0666666666666667,
+   "maqs": [
+    "PRECINTADORA"
+   ],
+   "p": 2,
+   "segs": [
+    [
+     8,
+     91.65333333333334,
+     92.72,
+     1.0666666666666667
+    ]
+   ],
+   "ini": 91.65333333333334,
+   "fin": 92.72
+  },
+  {
+   "id": 43,
+   "pedido": "P013",
+   "k": 0,
+   "rank": 14,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "teñir lona",
+     "rec": "TINTE",
+     "h": 7.2
+    }
+   ],
+   "h_teo": 7.2,
+   "h": 7.68,
+   "maqs": [
+    "TINTE"
+   ],
+   "p": 1,
+   "segs": [
+    [
+     4,
+     47.30666666666667,
+     52.0,
+     4.693333333333328
+    ],
+    [
+     5,
+     55.0,
+     57.98666666666667,
+     2.9866666666666717
+    ]
+   ],
+   "ini": 47.30666666666667,
+   "fin": 57.98666666666667
+  },
+  {
+   "id": 44,
+   "pedido": "P013",
+   "k": 1,
+   "rank": 14,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "coser asas",
+     "rec": "COST",
+     "h": 5.6
+    }
+   ],
+   "h_teo": 5.6,
+   "h": 5.973333333333333,
+   "maqs": [],
+   "p": 4,
+   "segs": [
+    [
+     5,
+     59.080000000000005,
+     61.0,
+     1.9199999999999946
+    ],
+    [
+     6,
+     68.0,
+     72.0,
+     4.0
+    ],
+    [
+     7,
+     79.0,
+     79.05333333333334,
+     0.05333333333333812
+    ]
+   ],
+   "ini": 59.080000000000005,
+   "fin": 79.05333333333334
+  },
+  {
+   "id": 45,
+   "pedido": "P013",
+   "k": 2,
+   "rank": 14,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "embolsar bolsa",
+     "rec": "EMBALAJE",
+     "h": 2.4
+    }
+   ],
+   "h_teo": 2.4,
+   "h": 2.56,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 2,
+   "segs": [
+    [
+     7,
+     80.76,
+     83.0,
+     2.239999999999995
+    ],
+    [
+     8,
+     90.0,
+     90.32000000000001,
+     0.32000000000000517
+    ]
+   ],
+   "ini": 80.76,
+   "fin": 90.32000000000001
+  },
+  {
+   "id": 46,
+   "pedido": "P002",
+   "k": 0,
+   "rank": 15,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "corte láser de paneles 20 L",
+     "rec": "LASER",
+     "h": 2.8
+    }
+   ],
+   "h_teo": 2.8,
+   "h": 2.9866666666666664,
+   "maqs": [
+    "LASER"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     0,
+     6.613333333333333,
+     8.0,
+     1.3866666666666667
+    ],
+    [
+     1,
+     11.0,
+     12.6,
+     1.5999999999999996
+    ]
+   ],
+   "ini": 6.613333333333333,
+   "fin": 12.6
+  },
+  {
+   "id": 47,
+   "pedido": "P010",
+   "k": 0,
+   "rank": 16,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 6.5
+    }
+   ],
+   "h_teo": 6.5,
+   "h": 6.933333333333334,
+   "maqs": [],
+   "p": 2,
+   "segs": [
+    [
+     4,
+     48.56,
+     50.0,
+     1.4399999999999977
+    ],
+    [
+     5,
+     57.0,
+     61.0,
+     4.0
+    ],
+    [
+     6,
+     68.0,
+     69.49333333333334,
+     1.4933333333333358
+    ]
+   ],
+   "ini": 48.56,
+   "fin": 69.49333333333334
+  },
+  {
+   "id": 48,
+   "pedido": "P010",
+   "k": 1,
+   "rank": 16,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "poner correas",
+     "rec": "MONT",
+     "h": 3.0
+    }
+   ],
+   "h_teo": 3.0,
+   "h": 3.2,
+   "maqs": [],
+   "p": 0,
+   "segs": [
+    [
+     6,
+     72.98666666666668,
+     74.0,
+     1.0133333333333212
+    ],
+    [
+     7,
+     77.0,
+     79.18666666666668,
+     2.186666666666679
+    ]
+   ],
+   "ini": 72.98666666666668,
+   "fin": 79.18666666666668
+  },
+  {
+   "id": 49,
+   "pedido": "P010",
+   "k": 2,
+   "rank": 16,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "remachar refuerzos",
+     "rec": "REMACH",
+     "h": 2.0
+    }
+   ],
+   "h_teo": 2.0,
+   "h": 2.1333333333333333,
+   "maqs": [
+    "REMACH"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     7,
+     79.18666666666668,
+     81.32000000000002,
+     2.1333333333333333
+    ]
+   ],
+   "ini": 79.18666666666668,
+   "fin": 81.32000000000002
+  },
+  {
+   "id": 50,
+   "pedido": "P010",
+   "k": 3,
+   "rank": 16,
+   "ops": [
+    {
+     "pos": 40,
+     "op": "bordar logo",
+     "rec": "BORD",
+     "h": 2.5
+    }
+   ],
+   "h_teo": 2.5,
+   "h": 2.6666666666666665,
+   "maqs": [
+    "BORD"
+   ],
+   "p": 4,
+   "segs": [
+    [
+     7,
+     81.72000000000001,
+     83.0,
+     1.279999999999987
+    ],
+    [
+     8,
+     90.0,
+     91.38666666666668,
+     1.3866666666666796
+    ]
+   ],
+   "ini": 81.72000000000001,
+   "fin": 91.38666666666668
+  },
+  {
+   "id": 51,
+   "pedido": "P010",
+   "k": 4,
+   "rank": 16,
+   "ops": [
+    {
+     "pos": 50,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.25
+    }
+   ],
+   "h_teo": 1.25,
+   "h": 1.3333333333333333,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 3,
+   "segs": [
+    [
+     8,
+     91.65333333333334,
+     92.98666666666666,
+     1.3333333333333333
+    ]
+   ],
+   "ini": 91.65333333333334,
+   "fin": 92.98666666666666
+  },
+  {
+   "id": 52,
+   "pedido": "P010",
+   "k": 5,
+   "rank": 16,
+   "ops": [
+    {
+     "pos": 60,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 1.0
+    }
+   ],
+   "h_teo": 1.0,
+   "h": 1.0666666666666667,
+   "maqs": [
+    "PRECINTADORA"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     8,
+     93.44000000000001,
+     94.50666666666667,
+     1.0666666666666667
+    ]
+   ],
+   "ini": 93.44000000000001,
+   "fin": 94.50666666666667
+  },
+  {
+   "id": 53,
+   "pedido": "P017",
+   "k": 0,
+   "rank": 17,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "corte láser de piel",
+     "rec": "LASER",
+     "h": 1.5
+    }
+   ],
+   "h_teo": 1.5,
+   "h": 1.6,
+   "maqs": [
+    "LASER"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     1,
+     17.4,
+     19.0,
+     1.6
+    ]
+   ],
+   "ini": 17.4,
+   "fin": 19.0
+  },
+  {
+   "id": 54,
+   "pedido": "P017",
+   "k": 1,
+   "rank": 17,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "encerar piel",
+     "rec": "TINTE",
+     "h": 3.0
+    }
+   ],
+   "h_teo": 3.0,
+   "h": 3.2,
+   "maqs": [
+    "TINTE"
+   ],
+   "p": 1,
+   "segs": [
+    [
+     7,
+     82.44000000000001,
+     85.0,
+     2.559999999999988
+    ],
+    [
+     8,
+     88.0,
+     88.64000000000001,
+     0.6400000000000121
+    ]
+   ],
+   "ini": 82.44000000000001,
+   "fin": 88.64000000000001
+  },
+  {
+   "id": 55,
+   "pedido": "P017",
+   "k": 2,
+   "rank": 17,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "coser cartera",
+     "rec": "COST",
+     "h": 4.5
+    }
+   ],
+   "h_teo": 4.5,
+   "h": 4.8,
+   "maqs": [],
+   "p": 0,
+   "segs": [
+    [
+     8,
+     88.64000000000001,
+     93.44000000000001,
+     4.8
+    ]
+   ],
+   "ini": 88.64000000000001,
+   "fin": 93.44000000000001
+  },
+  {
+   "id": 56,
+   "pedido": "P017",
+   "k": 3,
+   "rank": 17,
+   "ops": [
+    {
+     "pos": 40,
+     "op": "precintar caja",
+     "rec": "EMBALAJE",
+     "h": 0.6
+    }
+   ],
+   "h_teo": 0.6,
+   "h": 0.64,
+   "maqs": [
+    "PRECINTADORA"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     8,
+     94.50666666666667,
+     95.14666666666668,
+     0.64
+    ]
+   ],
+   "ini": 94.50666666666667,
+   "fin": 95.14666666666668
+  },
+  {
+   "id": 57,
+   "pedido": "P020",
+   "k": 0,
+   "rank": 18,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser forro",
+     "rec": "COST",
+     "h": 2.7
+    }
+   ],
+   "h_teo": 2.7,
+   "h": 2.8800000000000003,
+   "maqs": [],
+   "p": 0,
+   "segs": [
+    [
+     3,
+     39.986666666666665,
+     41.0,
+     1.0133333333333354
+    ],
+    [
+     4,
+     44.0,
+     45.86666666666667,
+     1.866666666666665
+    ]
+   ],
+   "ini": 39.986666666666665,
+   "fin": 45.86666666666667
+  },
+  {
+   "id": 58,
+   "pedido": "P020",
+   "k": 1,
+   "rank": 18,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "montar neceser",
+     "rec": "MONT",
+     "h": 3.0
+    }
+   ],
+   "h_teo": 3.0,
+   "h": 3.2,
+   "maqs": [],
+   "p": 0,
+   "segs": [
+    [
+     4,
+     50.56,
+     52.0,
+     1.4399999999999977
+    ],
+    [
+     5,
+     55.0,
+     56.760000000000005,
+     1.7600000000000025
+    ]
+   ],
+   "ini": 50.56,
+   "fin": 56.760000000000005
+  },
+  {
+   "id": 59,
+   "pedido": "P020",
+   "k": 2,
+   "rank": 18,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "embolsar neceser",
+     "rec": "EMBALAJE",
+     "h": 0.9
+    }
+   ],
+   "h_teo": 0.9,
+   "h": 0.96,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     5,
+     56.760000000000005,
+     57.720000000000006,
+     0.96
+    ]
+   ],
+   "ini": 56.760000000000005,
+   "fin": 57.720000000000006
+  },
+  {
+   "id": 60,
+   "pedido": "P014",
+   "k": 0,
+   "rank": 19,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser cremallera",
+     "rec": "COST",
+     "h": 3.2
+    }
+   ],
+   "h_teo": 3.2,
+   "h": 3.4133333333333336,
+   "maqs": [],
+   "p": 0,
+   "segs": [
+    [
+     2,
+     22.0,
+     25.413333333333334,
+     3.4133333333333336
+    ]
+   ],
+   "ini": 22.0,
+   "fin": 25.413333333333334
+  },
+  {
+   "id": 61,
+   "pedido": "P014",
+   "k": 1,
+   "rank": 19,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "coser cinturón",
+     "rec": "COST",
+     "h": 2.4
+    }
+   ],
+   "h_teo": 2.4,
+   "h": 2.56,
+   "maqs": [],
+   "p": 4,
+   "segs": [
+    [
+     3,
+     37.24,
+     39.0,
+     1.759999999999998
+    ],
+    [
+     4,
+     46.0,
+     46.800000000000004,
+     0.800000000000002
+    ]
+   ],
+   "ini": 37.24,
+   "fin": 46.800000000000004
+  },
+  {
+   "id": 62,
+   "pedido": "P014",
+   "k": 2,
+   "rank": 19,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "embolsar riñonera",
+     "rec": "EMBALAJE",
+     "h": 1.2
+    }
+   ],
+   "h_teo": 1.2,
+   "h": 1.28,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 4,
+   "segs": [
+    [
+     4,
+     46.800000000000004,
+     48.080000000000005,
+     1.28
+    ]
+   ],
+   "ini": 46.800000000000004,
+   "fin": 48.080000000000005
+  },
+  {
+   "id": 63,
+   "pedido": "P019",
+   "k": 0,
+   "rank": 20,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser cremallera",
+     "rec": "COST",
+     "h": 2.4
+    }
+   ],
+   "h_teo": 2.4,
+   "h": 2.56,
+   "maqs": [],
+   "p": 0,
+   "segs": [
+    [
+     4,
+     48.0,
+     50.56,
+     2.56
+    ]
+   ],
+   "ini": 48.0,
+   "fin": 50.56
+  },
+  {
+   "id": 64,
+   "pedido": "P019",
+   "k": 1,
+   "rank": 20,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "coser cinturón",
+     "rec": "COST",
+     "h": 1.8
+    }
+   ],
+   "h_teo": 1.8,
+   "h": 1.92,
+   "maqs": [],
+   "p": 0,
+   "segs": [
+    [
+     7,
+     83.45333333333336,
+     85.0,
+     1.5466666666666384
+    ],
+    [
+     8,
+     88.0,
+     88.37333333333336,
+     0.3733333333333615
+    ]
+   ],
+   "ini": 83.45333333333336,
+   "fin": 88.37333333333336
+  },
+  {
+   "id": 65,
+   "pedido": "P019",
+   "k": 2,
+   "rank": 20,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "embolsar riñonera",
+     "rec": "EMBALAJE",
+     "h": 0.9
+    }
+   ],
+   "h_teo": 0.9,
+   "h": 0.96,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 1,
+   "segs": [
+    [
+     8,
+     94.58666666666666,
+     95.54666666666665,
+     0.96
+    ]
+   ],
+   "ini": 94.58666666666666,
+   "fin": 95.54666666666665
+  },
+  {
+   "id": 66,
+   "pedido": "P018",
+   "k": 0,
+   "rank": 21,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser cuerpo de mochila",
+     "rec": "MONT",
+     "h": 6.0
+    }
+   ],
+   "h_teo": 6.0,
+   "h": 6.4,
+   "maqs": [],
+   "p": 2,
+   "segs": [
+    [
+     0,
+     2.0,
+     6.0,
+     4.0
+    ],
+    [
+     1,
+     13.0,
+     15.4,
+     2.4000000000000004
+    ]
+   ],
+   "ini": 2.0,
+   "fin": 15.4
+  },
+  {
+   "id": 67,
+   "pedido": "P018",
+   "k": 1,
+   "rank": 21,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "bordar dibujo",
+     "rec": "BORD",
+     "h": 3.6
+    }
+   ],
+   "h_teo": 3.6,
+   "h": 3.84,
+   "maqs": [
+    "BORD"
+   ],
+   "p": 4,
+   "segs": [
+    [
+     2,
+     25.12,
+     28.0,
+     2.879999999999999
+    ],
+    [
+     3,
+     35.0,
+     35.96,
+     0.9600000000000009
+    ]
+   ],
+   "ini": 25.12,
+   "fin": 35.96
+  },
+  {
+   "id": 68,
+   "pedido": "P018",
+   "k": 2,
+   "rank": 21,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "embolsar mochila",
+     "rec": "EMBALAJE",
+     "h": 1.2
+    }
+   ],
+   "h_teo": 1.2,
+   "h": 1.28,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 4,
+   "segs": [
+    [
+     3,
+     35.96,
+     37.24,
+     1.28
+    ]
+   ],
+   "ini": 35.96,
+   "fin": 37.24
+  },
+  {
+   "id": 69,
+   "pedido": "P022",
+   "k": 0,
+   "rank": 22,
+   "ops": [
+    {
+     "pos": 10,
+     "op": "coser asas",
+     "rec": "COST",
+     "h": 1.6
+    }
+   ],
+   "h_teo": 1.6,
+   "h": 1.7066666666666668,
+   "maqs": [],
+   "p": 1,
+   "segs": [
+    [
+     9,
+     101.05333333333336,
+     102.76000000000002,
+     1.7066666666666668
+    ]
+   ],
+   "ini": 101.05333333333336,
+   "fin": 102.76000000000002
+  },
+  {
+   "id": 70,
+   "pedido": "P022",
+   "k": 1,
+   "rank": 22,
+   "ops": [
+    {
+     "pos": 20,
+     "op": "bordar logo del cliente",
+     "rec": "BORD",
+     "h": 1.2
+    }
+   ],
+   "h_teo": 1.2,
+   "h": 1.28,
+   "maqs": [
+    "BORD"
+   ],
+   "p": 4,
+   "segs": [
+    [
+     9,
+     102.76000000000002,
+     104.04000000000002,
+     1.28
+    ]
+   ],
+   "ini": 102.76000000000002,
+   "fin": 104.04000000000002
+  },
+  {
+   "id": 71,
+   "pedido": "P022",
+   "k": 2,
+   "rank": 22,
+   "ops": [
+    {
+     "pos": 30,
+     "op": "embolsar bolsa",
+     "rec": "EMBALAJE",
+     "h": 0.6
+    }
+   ],
+   "h_teo": 0.6,
+   "h": 0.64,
+   "maqs": [
+    "EMBOLSADORA"
+   ],
+   "p": 0,
+   "segs": [
+    [
+     9,
+     104.04000000000002,
+     104.68000000000002,
+     0.64
+    ]
+   ],
+   "ini": 104.04000000000002,
+   "fin": 104.68000000000002
+  }
+ ],
+ "lineas": [
+  {
+   "art": "MP-LONA",
+   "desc": "Lona encerada (m)",
+   "cant": 360.0,
+   "antes": 1800.0,
+   "despues": 1440.0,
+   "camino": 400.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P001",
+   "reserva": true
+  },
+  {
+   "art": "MP-LONA",
+   "desc": "Lona encerada (m)",
+   "cant": 400.0,
+   "antes": 1440.0,
+   "despues": 1040.0,
+   "camino": 400.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P003",
+   "reserva": true
+  },
+  {
+   "art": "MP-CINTA",
+   "desc": "Cinta de nailon 40 mm (m)",
+   "cant": 1080.0,
+   "antes": 5000.0,
+   "despues": 3920.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P004",
+   "reserva": true
+  },
+  {
+   "art": "MP-ESPUMA",
+   "desc": "Espuma de 8 mm (m)",
+   "cant": 270.0,
+   "antes": 650.0,
+   "despues": 380.0,
+   "camino": 300.0,
+   "clase": "crítico",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P004",
+   "reserva": true
+  },
+  {
+   "art": "MP-LONA",
+   "desc": "Lona encerada (m)",
+   "cant": 50.0,
+   "antes": 1100.0,
+   "despues": 1050.0,
+   "camino": 400.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "SUB1",
+    "TALLER"
+   ],
+   "pedido": "P006",
+   "reserva": true
+  },
+  {
+   "art": "MP-CREM",
+   "desc": "Cremallera 50 cm",
+   "cant": 250.0,
+   "antes": 4000.0,
+   "despues": 3750.0,
+   "camino": 600.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P007",
+   "reserva": true
+  },
+  {
+   "art": "MP-HEB",
+   "desc": "Hebilla de 40 mm",
+   "cant": 500.0,
+   "antes": 3900.0,
+   "despues": 3400.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P007",
+   "reserva": true
+  },
+  {
+   "art": "MP-CREM",
+   "desc": "Cremallera 50 cm",
+   "cant": 500.0,
+   "antes": 3750.0,
+   "despues": 3250.0,
+   "camino": 600.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P011",
+   "reserva": true
+  },
+  {
+   "art": "MP-HEB",
+   "desc": "Hebilla de 40 mm",
+   "cant": 500.0,
+   "antes": 3400.0,
+   "despues": 2900.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P011",
+   "reserva": true
+  },
+  {
+   "art": "MP-PIEL",
+   "desc": "Piel vacuno (dm²)",
+   "cant": 800.0,
+   "antes": 1600.0,
+   "despues": 800.0,
+   "camino": 1000.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P016",
+   "reserva": true
+  },
+  {
+   "art": "MP-NAILON",
+   "desc": "Nailon ripstop (m)",
+   "cant": 180.0,
+   "antes": 520.0,
+   "despues": 340.0,
+   "camino": 0.0,
+   "clase": "crítico",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P015",
+   "reserva": true
+  },
+  {
+   "art": "MP-ESPUMA",
+   "desc": "Espuma de 8 mm (m)",
+   "cant": 90.0,
+   "antes": 380.0,
+   "despues": 290.0,
+   "camino": 300.0,
+   "clase": "crítico",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P015",
+   "reserva": true
+  },
+  {
+   "art": "MP-CREM",
+   "desc": "Cremallera 50 cm",
+   "cant": 450.0,
+   "antes": 3250.0,
+   "despues": 2800.0,
+   "camino": 600.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P015",
+   "reserva": true
+  },
+  {
+   "art": "MP-CINTA",
+   "desc": "Cinta de nailon 40 mm (m)",
+   "cant": 1200.0,
+   "antes": 3920.0,
+   "despues": 2720.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P005",
+   "reserva": true
+  },
+  {
+   "art": "MP-ESPUMA",
+   "desc": "Espuma de 8 mm (m)",
+   "cant": 300.0,
+   "antes": 290.0,
+   "despues": -10.0,
+   "camino": 300.0,
+   "clase": "espera",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P005",
+   "reserva": true
+  },
+  {
+   "art": "MP-CREM",
+   "desc": "Cremallera 50 cm",
+   "cant": 250.0,
+   "antes": 2800.0,
+   "despues": 2550.0,
+   "camino": 600.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P008",
+   "reserva": true
+  },
+  {
+   "art": "MP-HEB",
+   "desc": "Hebilla de 40 mm",
+   "cant": 500.0,
+   "antes": 2900.0,
+   "despues": 2400.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P008",
+   "reserva": true
+  },
+  {
+   "art": "MP-CREM",
+   "desc": "Cremallera 50 cm",
+   "cant": 500.0,
+   "antes": 2550.0,
+   "despues": 2050.0,
+   "camino": 600.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P012",
+   "reserva": true
+  },
+  {
+   "art": "MP-HEB",
+   "desc": "Hebilla de 40 mm",
+   "cant": 500.0,
+   "antes": 2400.0,
+   "despues": 1900.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P012",
+   "reserva": true
+  },
+  {
+   "art": "MP-CINTA",
+   "desc": "Cinta de nailon 40 mm (m)",
+   "cant": 720.0,
+   "antes": 2720.0,
+   "despues": 2000.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P021",
+   "reserva": true
+  },
+  {
+   "art": "MP-ESPUMA",
+   "desc": "Espuma de 8 mm (m)",
+   "cant": 180.0,
+   "antes": 0.0,
+   "despues": -180.0,
+   "camino": 290.0,
+   "clase": "espera",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P021",
+   "reserva": true
+  },
+  {
+   "art": "MP-CREM",
+   "desc": "Cremallera 50 cm",
+   "cant": 250.0,
+   "antes": 2050.0,
+   "despues": 1800.0,
+   "camino": 600.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P009",
+   "reserva": true
+  },
+  {
+   "art": "MP-HEB",
+   "desc": "Hebilla de 40 mm",
+   "cant": 500.0,
+   "antes": 1900.0,
+   "despues": 1400.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P009",
+   "reserva": true
+  },
+  {
+   "art": "MP-LONA",
+   "desc": "Lona encerada (m)",
+   "cant": 400.0,
+   "antes": 1040.0,
+   "despues": 640.0,
+   "camino": 400.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P013",
+   "reserva": true
+  },
+  {
+   "art": "MP-CINTA",
+   "desc": "Cinta de nailon 40 mm (m)",
+   "cant": 800.0,
+   "antes": 2000.0,
+   "despues": 1200.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P013",
+   "reserva": true
+  },
+  {
+   "art": "MP-LONA",
+   "desc": "Lona encerada (m)",
+   "cant": 240.0,
+   "antes": 640.0,
+   "despues": 400.0,
+   "camino": 400.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P002",
+   "reserva": true
+  },
+  {
+   "art": "MP-CREM",
+   "desc": "Cremallera 50 cm",
+   "cant": 250.0,
+   "antes": 1800.0,
+   "despues": 1550.0,
+   "camino": 600.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P010",
+   "reserva": true
+  },
+  {
+   "art": "MP-HEB",
+   "desc": "Hebilla de 40 mm",
+   "cant": 500.0,
+   "antes": 1400.0,
+   "despues": 900.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P010",
+   "reserva": true
+  },
+  {
+   "art": "MP-PIEL",
+   "desc": "Piel vacuno (dm²)",
+   "cant": 600.0,
+   "antes": 800.0,
+   "despues": 200.0,
+   "camino": 1000.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P017",
+   "reserva": true
+  },
+  {
+   "art": "MP-NAILON",
+   "desc": "Nailon ripstop (m)",
+   "cant": 120.0,
+   "antes": 340.0,
+   "despues": 220.0,
+   "camino": 0.0,
+   "clase": "crítico",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P020",
+   "reserva": true
+  },
+  {
+   "art": "MP-ESPUMA",
+   "desc": "Espuma de 8 mm (m)",
+   "cant": 60.0,
+   "antes": 0.0,
+   "despues": -60.0,
+   "camino": 110.0,
+   "clase": "espera",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P020",
+   "reserva": true
+  },
+  {
+   "art": "MP-CREM",
+   "desc": "Cremallera 50 cm",
+   "cant": 300.0,
+   "antes": 1550.0,
+   "despues": 1250.0,
+   "camino": 600.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P020",
+   "reserva": true
+  },
+  {
+   "art": "MP-NAILON",
+   "desc": "Nailon ripstop (m)",
+   "cant": 120.0,
+   "antes": 220.0,
+   "despues": 100.0,
+   "camino": 0.0,
+   "clase": "crítico",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P014",
+   "reserva": true
+  },
+  {
+   "art": "MP-CREM",
+   "desc": "Cremallera 50 cm",
+   "cant": 400.0,
+   "antes": 1250.0,
+   "despues": 850.0,
+   "camino": 600.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P014",
+   "reserva": true
+  },
+  {
+   "art": "MP-HEB",
+   "desc": "Hebilla de 40 mm",
+   "cant": 400.0,
+   "antes": 900.0,
+   "despues": 500.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P014",
+   "reserva": true
+  },
+  {
+   "art": "MP-NAILON",
+   "desc": "Nailon ripstop (m)",
+   "cant": 90.0,
+   "antes": 100.0,
+   "despues": 10.0,
+   "camino": 0.0,
+   "clase": "crítico",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P019",
+   "reserva": true
+  },
+  {
+   "art": "MP-CREM",
+   "desc": "Cremallera 50 cm",
+   "cant": 300.0,
+   "antes": 850.0,
+   "despues": 550.0,
+   "camino": 600.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P019",
+   "reserva": true
+  },
+  {
+   "art": "MP-HEB",
+   "desc": "Hebilla de 40 mm",
+   "cant": 300.0,
+   "antes": 500.0,
+   "despues": 200.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P019",
+   "reserva": true
+  },
+  {
+   "art": "MP-NAILON",
+   "desc": "Nailon ripstop (m)",
+   "cant": 150.0,
+   "antes": 10.0,
+   "despues": -140.0,
+   "camino": 0.0,
+   "clase": "insuficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P018",
+   "reserva": true
+  },
+  {
+   "art": "MP-CREM",
+   "desc": "Cremallera 50 cm",
+   "cant": 300.0,
+   "antes": 550.0,
+   "despues": 250.0,
+   "camino": 600.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P018",
+   "reserva": true
+  },
+  {
+   "art": "MP-LONA",
+   "desc": "Lona encerada (m)",
+   "cant": 80.0,
+   "antes": 400.0,
+   "despues": 320.0,
+   "camino": 400.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P022",
+   "reserva": true
+  },
+  {
+   "art": "MP-CINTA",
+   "desc": "Cinta de nailon 40 mm (m)",
+   "cant": 200.0,
+   "antes": 1200.0,
+   "despues": 1000.0,
+   "camino": 0.0,
+   "clase": "suficiente",
+   "almacenes": [
+    "TALLER"
+   ],
+   "pedido": "P022",
+   "reserva": true
+  }
+ ],
+ "avisos": [],
+ "carga": [
+  [
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   6.88,
+   4.1067
+  ],
+  [
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   8.0,
+   5.6,
+   1.7067
+  ],
+  [
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   2.72,
+   0.0
+  ],
+  [
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   1.6,
+   0.0
+  ],
+  [
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   4.0,
+   1.3333
+  ]
+ ]
+}

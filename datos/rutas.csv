@@ -1,0 +1,74 @@
+pedido;posicion;recurso;operacion;horas
+P001;10;LASER;corte láser de paneles 20 L;4.2
+P002;10;LASER;corte láser de paneles 20 L;2.8
+P003;10;LASER;corte láser de paneles 30 L;4.5
+P004;10;COST;cortar cinta de correa;4.5
+P004;20;COST;coser acolchado de correa;12.6
+P005;10;COST;cortar cinta de correa;5.0
+P005;20;COST;coser acolchado de correa;14.0
+P006;10;SCT;SERIGRAFIA solapa en subcontrata;5.0
+P007;10;MONT;coser cuerpo de mochila;6.5
+P007;20;MONT;poner correas;3.0
+P007;30;REMACH;remachar refuerzos;2.0
+P007;40;BORD;bordar logo;2.5
+P007;50;EMBALAJE;embolsar mochila;1.25
+P007;60;EMBALAJE;precintar caja;1.0
+P008;10;MONT;coser cuerpo de mochila;6.5
+P008;20;MONT;poner correas;3.0
+P008;30;REMACH;remachar refuerzos;2.0
+P008;40;BORD;bordar logo;2.5
+P008;50;EMBALAJE;embolsar mochila;1.25
+P008;60;EMBALAJE;precintar caja;1.0
+P009;10;MONT;coser cuerpo de mochila;6.5
+P009;20;MONT;poner correas;3.0
+P009;30;REMACH;remachar refuerzos;2.0
+P009;40;BORD;bordar logo;2.5
+P009;50;EMBALAJE;embolsar mochila;1.25
+P009;60;EMBALAJE;precintar caja;1.0
+P010;10;MONT;coser cuerpo de mochila;6.5
+P010;20;MONT;poner correas;3.0
+P010;30;REMACH;remachar refuerzos;2.0
+P010;40;BORD;bordar logo;2.5
+P010;50;EMBALAJE;embolsar mochila;1.25
+P010;60;EMBALAJE;precintar caja;1.0
+P011;10;MONT;coser cuerpo de mochila;8.0
+P011;20;MONT;poner correas;3.25
+P011;30;REMACH;remachar refuerzos;2.25
+P011;40;EMBALAJE;embolsar mochila;1.5
+P011;50;EMBALAJE;precintar caja;1.0
+P012;10;MONT;coser cuerpo de mochila;8.0
+P012;20;MONT;poner correas;3.25
+P012;30;REMACH;remachar refuerzos;2.25
+P012;40;EMBALAJE;embolsar mochila;1.5
+P012;50;EMBALAJE;precintar caja;1.0
+P013;10;TINTE;teñir lona;7.2
+P013;20;COST;coser asas;5.6
+P013;30;EMBALAJE;embolsar bolsa;2.4
+P014;10;COST;coser cremallera;3.2
+P014;20;COST;coser cinturón;2.4
+P014;30;EMBALAJE;embolsar riñonera;1.2
+P015;10;COST;coser forro;4.05
+P015;20;MONT;montar neceser;4.5
+P015;30;EMBALAJE;embolsar neceser;1.35
+P016;10;LASER;corte láser de piel;2.0
+P016;20;TINTE;encerar piel;4.0
+P016;30;COST;coser cartera;6.0
+P016;40;EMBALAJE;precintar caja;0.8
+P017;10;LASER;corte láser de piel;1.5
+P017;20;TINTE;encerar piel;3.0
+P017;30;COST;coser cartera;4.5
+P017;40;EMBALAJE;precintar caja;0.6
+P018;10;MONT;coser cuerpo de mochila;6.0
+P018;20;BORD;bordar dibujo;3.6
+P018;30;EMBALAJE;embolsar mochila;1.2
+P019;10;COST;coser cremallera;2.4
+P019;20;COST;coser cinturón;1.8
+P019;30;EMBALAJE;embolsar riñonera;0.9
+P020;10;COST;coser forro;2.7
+P020;20;MONT;montar neceser;3.0
+P020;30;EMBALAJE;embolsar neceser;0.9
+P021;10;COST;cortar cinta de correa;3.0
+P021;20;COST;coser acolchado de correa;8.4
+P022;10;COST;coser asas;1.6
+P022;20;BORD;bordar logo del cliente;1.2
+P022;30;EMBALAJE;embolsar bolsa;0.6

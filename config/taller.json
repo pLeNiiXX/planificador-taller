@@ -1,0 +1,124 @@
+{
+  "nombre": "Taller de ejemplo",
+  "nota": "Taller ficticio de mochilas y bolsos. Todos los nombres, artículos, clientes y cantidades son inventados.",
+  "hoy": "2026-03-02",
+  "inicio": "2026-03-03",
+  "festivos": [
+    "2026-03-19"
+  ],
+  "horizonte_dias": 80,
+  "hora_inicio": 6.0,
+  "horas_dia_plan": 11.0,
+  "personas": [
+    {
+      "nombre": "Ane",
+      "tramos": [
+        [
+          0.0,
+          8.0
+        ]
+      ]
+    },
+    {
+      "nombre": "Jon",
+      "tramos": [
+        [
+          0.0,
+          8.0
+        ]
+      ]
+    },
+    {
+      "nombre": "Laura",
+      "tramos": [
+        [
+          2.0,
+          6.0
+        ]
+      ]
+    },
+    {
+      "nombre": "Mikel",
+      "tramos": [
+        [
+          2.0,
+          6.0
+        ]
+      ]
+    },
+    {
+      "nombre": "Sara",
+      "tramos": [
+        [
+          2.0,
+          6.0
+        ]
+      ]
+    }
+  ],
+  "maquinas_con_operario": {
+    "LASER": [
+      "Ane",
+      "Jon"
+    ]
+  },
+  "tareas_fijas": [
+    {
+      "persona": "Jon",
+      "recursos": [
+        "TINTE"
+      ],
+      "palabras": [
+        "teñir",
+        "encerar"
+      ]
+    },
+    {
+      "persona": "Sara",
+      "recursos": [
+        "BORD"
+      ],
+      "palabras": [
+        "bordar"
+      ]
+    }
+  ],
+  "centros_de_trabajo": [
+    "COST",
+    "MONT"
+  ],
+  "puestos_por_operacion": {
+    "EMBALAJE": [
+      [
+        "embolsar",
+        "EMBOLSADORA"
+      ],
+      [
+        "",
+        "PRECINTADORA"
+      ]
+    ]
+  },
+  "recurso_subcontrata": "SCT",
+  "almacen_taller": "TALLER",
+  "almacen_terminado": "PT",
+  "subcontratas": [
+    {
+      "palabra": "SERIGRAF",
+      "almacen": "SUB1"
+    }
+  ],
+  "cliente_stock": "Almacén",
+  "clientes_bajo_pedido": [
+    "Regalos Corporativos Demo"
+  ],
+  "jornada": 8.0,
+  "horas_efectivas": 7.5,
+  "min_tarea": 0.5,
+  "min_sentada": 1.5,
+  "min_arranque": 1.0,
+  "max_dias_seguidos": 5,
+  "intentos": 20000,
+  "semilla": 7,
+  "tema": "sibol"
+}

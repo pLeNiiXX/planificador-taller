@@ -1,0 +1,23 @@
+pedido;ot;articulo;descripcion;cantidad;ud;cliente;fecha;entrega
+P001;OT-1001;SE-PANEL20;Paneles cortados 20 L;600;ud;Almacén;24/02/2026;08/03/2026
+P002;OT-1002;SE-PANEL20;Paneles cortados 20 L;400;ud;Almacén;27/02/2026;17/03/2026
+P003;OT-1003;SE-PANEL30;Paneles cortados 30 L;500;ud;Almacén;19/02/2026;10/03/2026
+P004;OT-1004;SE-CORREA;Correa acolchada;900;ud;Almacén;20/02/2026;07/03/2026
+P005;OT-1005;SE-CORREA;Correa acolchada;1000;ud;Almacén;20/02/2026;16/03/2026
+P006;OT-1006;SE-SOLAPA;Solapa serigrafiada;500;ud;Almacén;23/02/2026;11/03/2026
+P007;OT-1007;MO-20;Mochila urbana 20 L;250;ud;Almacén;24/02/2026;12/03/2026
+P008;OT-1008;MO-20;Mochila urbana 20 L;250;ud;Almacén;10/02/2026;14/03/2026
+P009;OT-1009;MO-20;Mochila urbana 20 L;250;ud;Almacén;25/02/2026;22/03/2026
+P010;OT-1010;MO-20;Mochila urbana 20 L;250;ud;Almacén;14/02/2026;26/03/2026
+P011;OT-1011;MO-30;Mochila de viaje 30 L;250;ud;Almacén;26/02/2026;14/03/2026
+P012;OT-1012;MO-30;Mochila de viaje 30 L;250;ud;Almacén;27/02/2026;18/03/2026
+P013;OT-1013;BA-TOTE;Bolsa tote de lona;800;ud;Almacén;25/02/2026;20/03/2026
+P014;OT-1014;RI-01;Riñonera de nailon;400;ud;Almacén;21/02/2026;01/04/2026
+P015;OT-1015;NE-01;Neceser acolchado;450;ud;Almacén;20/02/2026;14/03/2026
+P016;OT-1016;CA-PIEL;Cartera de piel encerada;200;ud;Almacén;11/02/2026;11/03/2026
+P017;OT-1017;CA-PIEL;Cartera de piel encerada;150;ud;Almacén;27/02/2026;27/03/2026
+P018;OT-1018;MO-KIDS;Mochila infantil;300;ud;Almacén;10/02/2026;11/04/2026
+P019;OT-1019;RI-01;Riñonera de nailon;300;ud;Almacén;21/02/2026;06/04/2026
+P020;OT-1020;NE-01;Neceser acolchado;300;ud;Almacén;10/02/2026;30/03/2026
+P021;OT-1021;SE-CORREA;Correa acolchada;600;ud;Almacén;14/02/2026;24/03/2026
+P022;OT-1022;BO-CORP;Bolsa de regalo para empresa;200;ud;Regalos Corporativos Demo;20/02/2026;17/03/2026

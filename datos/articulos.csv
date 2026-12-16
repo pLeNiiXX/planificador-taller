@@ -1,0 +1,9 @@
+codigo;descripcion;stock;pedidos_venta;consumo_mensual;clase;necesidad_3_meses
+MO-20;Mochila urbana 20 L;420;380;310;A;890
+MO-30;Mochila de viaje 30 L;150;260;180;A;650
+BA-TOTE;Bolsa tote de lona;900;200;260;B;80
+RI-01;Riñonera de nailon;640;0;90;C;0
+NE-01;Neceser acolchado;210;120;140;B;330
+CA-PIEL;Cartera de piel encerada;80;60;70;B;190
+MO-KIDS;Mochila infantil;1500;0;40;C;0
+BO-CORP;Bolsa de regalo para empresa;0;0;0;bajo pedido;0

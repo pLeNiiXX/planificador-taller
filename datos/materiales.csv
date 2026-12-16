@@ -1,0 +1,57 @@
+pedido;posicion;articulo;descripcion;cantidad;ud
+P001;1;MP-LONA;Lona encerada (m);360.0;ud
+P002;1;MP-LONA;Lona encerada (m);240.0;ud
+P003;1;MP-LONA;Lona encerada (m);400.0;ud
+P004;1;MP-CINTA;Cinta de nailon 40 mm (m);1080.0;ud
+P004;2;MP-ESPUMA;Espuma de 8 mm (m);270.0;ud
+P005;1;MP-CINTA;Cinta de nailon 40 mm (m);1200.0;ud
+P005;2;MP-ESPUMA;Espuma de 8 mm (m);300.0;ud
+P006;1;MP-LONA;Lona encerada (m);50.0;ud
+P007;1;SE-PANEL20;Paneles cortados 20 L;250;ud
+P007;2;SE-CORREA;Correa acolchada;500;ud
+P007;3;MP-CREM;Cremallera 50 cm;250;ud
+P007;4;MP-HEB;Hebilla de 40 mm;500;ud
+P008;1;SE-PANEL20;Paneles cortados 20 L;250;ud
+P008;2;SE-CORREA;Correa acolchada;500;ud
+P008;3;MP-CREM;Cremallera 50 cm;250;ud
+P008;4;MP-HEB;Hebilla de 40 mm;500;ud
+P009;1;SE-PANEL20;Paneles cortados 20 L;250;ud
+P009;2;SE-CORREA;Correa acolchada;500;ud
+P009;3;MP-CREM;Cremallera 50 cm;250;ud
+P009;4;MP-HEB;Hebilla de 40 mm;500;ud
+P010;1;SE-PANEL20;Paneles cortados 20 L;250;ud
+P010;2;SE-CORREA;Correa acolchada;500;ud
+P010;3;MP-CREM;Cremallera 50 cm;250;ud
+P010;4;MP-HEB;Hebilla de 40 mm;500;ud
+P011;1;SE-PANEL30;Paneles cortados 30 L;250;ud
+P011;2;SE-CORREA;Correa acolchada;500;ud
+P011;3;SE-SOLAPA;Solapa serigrafiada;250;ud
+P011;4;MP-CREM;Cremallera 50 cm;500;ud
+P011;5;MP-HEB;Hebilla de 40 mm;500;ud
+P012;1;SE-PANEL30;Paneles cortados 30 L;250;ud
+P012;2;SE-CORREA;Correa acolchada;500;ud
+P012;3;SE-SOLAPA;Solapa serigrafiada;250;ud
+P012;4;MP-CREM;Cremallera 50 cm;500;ud
+P012;5;MP-HEB;Hebilla de 40 mm;500;ud
+P013;1;MP-LONA;Lona encerada (m);400.0;ud
+P013;2;MP-CINTA;Cinta de nailon 40 mm (m);800.0;ud
+P014;1;MP-NAILON;Nailon ripstop (m);120.0;ud
+P014;2;MP-CREM;Cremallera 50 cm;400;ud
+P014;3;MP-HEB;Hebilla de 40 mm;400;ud
+P015;1;MP-NAILON;Nailon ripstop (m);180.0;ud
+P015;2;MP-ESPUMA;Espuma de 8 mm (m);90.0;ud
+P015;3;MP-CREM;Cremallera 50 cm;450;ud
+P016;1;MP-PIEL;Piel vacuno (dm²);800;ud
+P017;1;MP-PIEL;Piel vacuno (dm²);600;ud
+P018;1;MP-NAILON;Nailon ripstop (m);150.0;ud
+P018;2;MP-CREM;Cremallera 50 cm;300;ud
+P019;1;MP-NAILON;Nailon ripstop (m);90.0;ud
+P019;2;MP-CREM;Cremallera 50 cm;300;ud
+P019;3;MP-HEB;Hebilla de 40 mm;300;ud
+P020;1;MP-NAILON;Nailon ripstop (m);120.0;ud
+P020;2;MP-ESPUMA;Espuma de 8 mm (m);60.0;ud
+P020;3;MP-CREM;Cremallera 50 cm;300;ud
+P021;1;MP-CINTA;Cinta de nailon 40 mm (m);720.0;ud
+P021;2;MP-ESPUMA;Espuma de 8 mm (m);180.0;ud
+P022;1;MP-LONA;Lona encerada (m);80.0;ud
+P022;2;MP-CINTA;Cinta de nailon 40 mm (m);200.0;ud

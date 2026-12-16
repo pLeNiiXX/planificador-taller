@@ -1,0 +1,8 @@
+pedido;cliente;articulo;fecha_entrega;pendiente
+V501;Deportes Ejemplo;MO-20;2026-03-06;300
+V502;Montaña Ficticia;MO-20;2026-03-11;250
+V503;Viajes Demo;MO-30;2026-03-11;200
+V504;Deportes Ejemplo;MO-30;2026-03-17;140
+V505;Farmacias Muestra;NE-01;2026-03-07;120
+V506;Librerías Prueba;BA-TOTE;2026-03-13;900
+V507;Regalos Muestra;CA-PIEL;2026-03-12;110

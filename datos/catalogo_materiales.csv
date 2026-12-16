@@ -1,0 +1,28 @@
+articulo;posicion;material;descripcion;cantidad_por_ud;ud
+SE-PANEL20;1;MP-LONA;Lona encerada (m);0.6;ud
+SE-PANEL30;1;MP-LONA;Lona encerada (m);0.8;ud
+SE-CORREA;1;MP-CINTA;Cinta de nailon 40 mm (m);1.2;ud
+SE-CORREA;2;MP-ESPUMA;Espuma de 8 mm (m);0.3;ud
+SE-SOLAPA;1;MP-LONA;Lona encerada (m);0.1;ud
+MO-20;1;SE-PANEL20;Paneles cortados 20 L;1;ud
+MO-20;2;SE-CORREA;Correa acolchada;2;ud
+MO-20;3;MP-CREM;Cremallera 50 cm;1;ud
+MO-20;4;MP-HEB;Hebilla de 40 mm;2;ud
+MO-30;1;SE-PANEL30;Paneles cortados 30 L;1;ud
+MO-30;2;SE-CORREA;Correa acolchada;2;ud
+MO-30;3;SE-SOLAPA;Solapa serigrafiada;1;ud
+MO-30;4;MP-CREM;Cremallera 50 cm;2;ud
+MO-30;5;MP-HEB;Hebilla de 40 mm;2;ud
+BA-TOTE;1;MP-LONA;Lona encerada (m);0.5;ud
+BA-TOTE;2;MP-CINTA;Cinta de nailon 40 mm (m);1.0;ud
+RI-01;1;MP-NAILON;Nailon ripstop (m);0.3;ud
+RI-01;2;MP-CREM;Cremallera 50 cm;1;ud
+RI-01;3;MP-HEB;Hebilla de 40 mm;1;ud
+NE-01;1;MP-NAILON;Nailon ripstop (m);0.4;ud
+NE-01;2;MP-ESPUMA;Espuma de 8 mm (m);0.2;ud
+NE-01;3;MP-CREM;Cremallera 50 cm;1;ud
+CA-PIEL;1;MP-PIEL;Piel vacuno (dm²);4;ud
+MO-KIDS;1;MP-NAILON;Nailon ripstop (m);0.5;ud
+MO-KIDS;2;MP-CREM;Cremallera 50 cm;1;ud
+BO-CORP;1;MP-LONA;Lona encerada (m);0.4;ud
+BO-CORP;2;MP-CINTA;Cinta de nailon 40 mm (m);1.0;ud

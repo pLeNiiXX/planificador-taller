@@ -1,0 +1,36 @@
+articulo;posicion;recurso;operacion;horas_por_100
+SE-PANEL20;10;LASER;corte láser de paneles 20 L;0.7
+SE-PANEL30;10;LASER;corte láser de paneles 30 L;0.9
+SE-CORREA;10;COST;cortar cinta de correa;0.5
+SE-CORREA;20;COST;coser acolchado de correa;1.4
+SE-SOLAPA;10;SCT;SERIGRAFIA solapa en subcontrata;1.0
+MO-20;10;MONT;coser cuerpo de mochila;2.6
+MO-20;20;MONT;poner correas;1.2
+MO-20;30;REMACH;remachar refuerzos;0.8
+MO-20;40;BORD;bordar logo;1.0
+MO-20;50;EMBALAJE;embolsar mochila;0.5
+MO-20;60;EMBALAJE;precintar caja;0.4
+MO-30;10;MONT;coser cuerpo de mochila;3.2
+MO-30;20;MONT;poner correas;1.3
+MO-30;30;REMACH;remachar refuerzos;0.9
+MO-30;40;EMBALAJE;embolsar mochila;0.6
+MO-30;50;EMBALAJE;precintar caja;0.4
+BA-TOTE;10;TINTE;teñir lona;0.9
+BA-TOTE;20;COST;coser asas;0.7
+BA-TOTE;30;EMBALAJE;embolsar bolsa;0.3
+RI-01;10;COST;coser cremallera;0.8
+RI-01;20;COST;coser cinturón;0.6
+RI-01;30;EMBALAJE;embolsar riñonera;0.3
+NE-01;10;COST;coser forro;0.9
+NE-01;20;MONT;montar neceser;1.0
+NE-01;30;EMBALAJE;embolsar neceser;0.3
+CA-PIEL;10;LASER;corte láser de piel;1.0
+CA-PIEL;20;TINTE;encerar piel;2.0
+CA-PIEL;30;COST;coser cartera;3.0
+CA-PIEL;40;EMBALAJE;precintar caja;0.4
+MO-KIDS;10;MONT;coser cuerpo de mochila;2.0
+MO-KIDS;20;BORD;bordar dibujo;1.2
+MO-KIDS;30;EMBALAJE;embolsar mochila;0.4
+BO-CORP;10;COST;coser asas;0.8
+BO-CORP;20;BORD;bordar logo del cliente;0.6
+BO-CORP;30;EMBALAJE;embolsar bolsa;0.3

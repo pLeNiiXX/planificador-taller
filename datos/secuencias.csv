@@ -1,0 +1,33 @@
+articulo;paso;operacion;estado
+SE-CORREA;1;cortar cinta de correa;confirmada
+SE-CORREA;2;coser acolchado de correa;confirmada
+MO-20;1;coser cuerpo de mochila;confirmada
+MO-20;2;poner correas;confirmada
+MO-20;3;remachar refuerzos;confirmada
+MO-20;4;bordar logo;confirmada
+MO-20;5;embolsar mochila;confirmada
+MO-20;6;precintar caja;confirmada
+MO-30;1;coser cuerpo de mochila;confirmada
+MO-30;2;poner correas;confirmada
+MO-30;3;remachar refuerzos;confirmada
+MO-30;4;embolsar mochila;confirmada
+MO-30;5;precintar caja;confirmada
+BA-TOTE;1;teñir lona;confirmada
+BA-TOTE;2;coser asas;confirmada
+BA-TOTE;3;embolsar bolsa;confirmada
+RI-01;1;coser cremallera;confirmada
+RI-01;2;coser cinturón;confirmada
+RI-01;3;embolsar riñonera;confirmada
+NE-01;1;coser forro;confirmada
+NE-01;2;montar neceser;confirmada
+NE-01;3;embolsar neceser;confirmada
+CA-PIEL;1;corte láser de piel;confirmada
+CA-PIEL;2;encerar piel;confirmada
+CA-PIEL;3;coser cartera;confirmada
+CA-PIEL;4;precintar caja;confirmada
+MO-KIDS;1;coser cuerpo de mochila;confirmada
+MO-KIDS;2;bordar dibujo;confirmada
+MO-KIDS;3;embolsar mochila;confirmada
+BO-CORP;1;coser asas;confirmada
+BO-CORP;2;bordar logo del cliente;confirmada
+BO-CORP;3;embolsar bolsa;confirmada

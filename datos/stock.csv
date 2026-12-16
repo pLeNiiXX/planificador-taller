@@ -1,0 +1,20 @@
+articulo;descripcion;TALLER;SUB1;PT;en_camino
+MP-LONA;;1800;60;0;400
+MP-CINTA;;5000;0;0;0
+MP-ESPUMA;;650;0;0;300
+MP-CREM;;4000;0;0;600
+MP-HEB;;3900;0;0;0
+MP-NAILON;;520;0;0;0
+MP-PIEL;;1600;0;0;1000
+SE-PANEL20;;150;0;0;0
+SE-PANEL30;;0;0;0;0
+SE-CORREA;;300;0;0;0
+SE-SOLAPA;;0;0;0;0
+MO-20;Mochila urbana 20 L;0;0;420;0
+MO-30;Mochila de viaje 30 L;0;0;150;0
+BA-TOTE;Bolsa tote de lona;0;0;900;0
+RI-01;Riñonera de nailon;0;0;640;0
+NE-01;Neceser acolchado;0;0;210;0
+CA-PIEL;Cartera de piel encerada;0;0;80;0
+MO-KIDS;Mochila infantil;0;0;1500;0
+BO-CORP;Bolsa de regalo para empresa;0;0;0;0
